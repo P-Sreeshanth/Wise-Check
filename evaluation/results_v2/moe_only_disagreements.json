@@ -1,0 +1,92 @@
+[
+  {
+    "claim": "Starrcade was an annual professional wrestling event that began in 1988.",
+    "gold": "FALSE",
+    "pred": "PARTIALLY_TRUE",
+    "correct": false,
+    "expert_verdicts": [
+      "PARTIALLY_TRUE",
+      "INSUFFICIENT_EVIDENCE",
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": null
+  },
+  {
+    "claim": "Ron Weasley is a President.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "FALSE",
+    "correct": false,
+    "expert_verdicts": [
+      "FALSE",
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": null
+  },
+  {
+    "claim": "Sheryl Lee has yet to appear in a film as of 2016.",
+    "gold": "FALSE",
+    "pred": "FALSE",
+    "correct": true,
+    "expert_verdicts": [
+      "TRUE",
+      "FALSE"
+    ],
+    "debate": null
+  },
+  {
+    "claim": "The Road to El Dorado stars Tim Allen.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "TRUE",
+    "correct": false,
+    "expert_verdicts": [
+      "TRUE",
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": null
+  },
+  {
+    "claim": "Speech recognition incorporates knowledge and research into multiple fields.",
+    "gold": "TRUE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE",
+      "TRUE"
+    ],
+    "debate": null
+  },
+  {
+    "claim": "Humphrey Bogart was ranked greatest male star of Classic American cinema.",
+    "gold": "TRUE",
+    "pred": "TRUE",
+    "correct": true,
+    "expert_verdicts": [
+      "TRUE",
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": null
+  },
+  {
+    "claim": "Daag is a painting.",
+    "gold": "FALSE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE",
+      "INSUFFICIENT_EVIDENCE",
+      "TRUE"
+    ],
+    "debate": null
+  },
+  {
+    "claim": "Sora (Kingdom Hearts) and Donald Duck went on an adventure.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "TRUE",
+    "correct": false,
+    "expert_verdicts": [
+      "TRUE",
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": null
+  }
+]

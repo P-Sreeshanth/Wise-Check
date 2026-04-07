@@ -1,0 +1,411 @@
+[
+  {
+    "claim": "Tilda Swinton is a vegan.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": true,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The only evidence supplied is a failed web request (403 Forbidden) with no content confirming or denying Tilda Swinton's dietary habits. Without any reliable source or factual information, the claim cannot be verified.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only evidence supplied is a failed web request (403 Forbidden) with no content confirming or denying Tilda Swinton's dietary habits. Without any reliable source or factual information, the claim cannot be verified.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 90.0,
+      "judge_rationale": "Both experts correctly note that the only supplied evidence is a failed 403 error, which provides no factual information about Tilda Swinton's diet. Without any reliable source confirming or denying the claim, it cannot be verified."
+    }
+  },
+  {
+    "claim": "There is a capital called Mogadishu.",
+    "gold": "TRUE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The only provided evidence is a failed retrieval error with no content about Mogadishu, so there is no supporting or contradicting information to assess the claim.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a failed retrieval error with no content about Mogadishu, so there is no supporting or contradicting information to assess the claim.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 95.0,
+      "judge_rationale": "The only evidence presented is a 403 error indicating that no content was retrieved. Without any substantive source confirming or denying the claim, there is no basis to assess its truthfulness. Both experts correctly identified the lack of evidence, making the INSUFFICIENT_EVIDENCE verdict the most appropriate."
+    }
+  },
+  {
+    "claim": "Andrew Kevin Walker is only Chinese.",
+    "gold": "FALSE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The provided evidence consists solely of a failed retrieval error with no substantive information about Andrew Kevin Walker's ethnicity or nationality. Without any reliable source or data, the claim cannot be verified or refuted.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The provided evidence consists solely of a failed retrieval error with no substantive information about Andrew Kevin Walker's ethnicity or nationality. Without any reliable source or data, the claim cannot be verified or refuted.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 20.0,
+      "judge_rationale": "Both experts reached the same conclusion based solely on a failed retrieval error, indicating no substantive evidence about Andrew Kevin Walker's ethnicity or nationality. With no reliable sources presented, the claim cannot be verified or refuted, and the low confidence reflects the lack of information."
+    }
+  },
+  {
+    "claim": "The Cretaceous ended.",
+    "gold": "TRUE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The only provided evidence is a failed retrieval error with no content supporting or refuting the claim. Without reliable source information, the claim cannot be verified.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a failed retrieval error with no content supporting or refuting the claim. Without reliable source information, the claim cannot be verified.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 100.0,
+      "judge_rationale": "Both experts provided identical verdicts (INSUFFICIENT_EVIDENCE) and reasoning, citing the same lack of any retrieved source material. Since there is no substantive evidence to evaluate the claim, their assessments are equally justified, making the INSUFFICIENT_EVIDENCE verdict the most appropriate."
+    }
+  },
+  {
+    "claim": "CBS is the network that aired The Millers.",
+    "gold": "TRUE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE",
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "technology",
+      "pro_rationale": "The provided evidence consists only of a failed retrieval error with no content about the claim, so there is no information to verify whether CBS aired The Millers.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The provided evidence consists only of a failed retrieval error and does not contain any information confirming or denying that CBS aired The Millers. Without supporting evidence, the claim cannot be verified.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 15.0,
+      "judge_rationale": "Both experts correctly note that the only provided 'evidence' is a 403 error, which contains no information about the claim. Since no verifiable source is available, the claim cannot be confirmed or refuted. The GENERAL expert's stance of zero confidence more accurately reflects the complete lack of evidence, making it the better-supported assessment."
+    }
+  },
+  {
+    "claim": "Sim\u00f3n Bol\u00edvar is only known as Sim\u00f3n Bol\u00edvar.",
+    "gold": "FALSE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The only supplied source failed to retrieve any information, providing no evidence about whether Sim\u00f3n Bol\u00edvar is known by other names or titles. Without supporting evidence, the claim cannot be verified.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only supplied source failed to retrieve any information, providing no evidence about whether Sim\u00f3n Bol\u00edvar is known by other names or titles. Without supporting evidence, the claim cannot be verified.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 90.0,
+      "judge_rationale": "Both experts present identical reasoning that the only provided source failed to retrieve any information, leaving no evidence to confirm or refute the claim. Since no external data is available to assess whether Sim\u00f3n Bol\u00edvar is known by any other names or titles, the claim cannot be verified. The consensus and clear justification make the INSUFFICIENT_EVIDENCE verdict well\u2011supported."
+    }
+  },
+  {
+    "claim": "Colin Kaepernick became a starter during the 49ers 63rd season in the Republican Party.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": true,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE",
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "science",
+      "pro_rationale": "The provided evidence consists solely of a retrieval error with no substantive information about Colin Kaepernick, the 49ers' 63rd season, or any connection to the Republican Party. Without verifiable sources, the claim cannot be evaluated.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only supplied source is a failed retrieval error, providing no factual information about Colin Kaepernick's starter status, the 49ers' 63rd season, or any connection to the Republican Party. Without verifiable evidence, the claim cannot be confirmed or refuted.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 90.0,
+      "judge_rationale": "Both experts correctly identify that the only provided source is a 403 retrieval error, offering no factual information about Colin Kaepernick, the 49ers' 63rd season, or any Republican Party connection. The claim cannot be evaluated. Between the two, Expert SCIENCE's assignment of 0% confidence more accurately reflects the complete absence of evidence, making its verdict better supported."
+    }
+  },
+  {
+    "claim": "Hot Right Now is mistakenly attributed to DJ Fresh.",
+    "gold": "FALSE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The provided evidence consists solely of a failed attempt to retrieve information from Wikipedia, yielding a 403 Forbidden error. No content confirming or denying the claim that the song \"Hot Right Now\" is mistakenly attributed to DJ Fresh is available. Without reliable sources or verifiable data, the claim cannot be evaluated.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The provided evidence consists solely of a failed attempt to retrieve information from Wikipedia, yielding a 403 Forbidden error. No content confirming or denying the claim that the song \"Hot Right Now\" is mistakenly attributed to DJ Fresh is available. Without reliable sources or verifiable data, the claim cannot be evaluated.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 85.0,
+      "judge_rationale": "Both experts correctly identified that the only provided 'evidence' is a 403 error from a failed Wikipedia query, which offers no substantive information to confirm or refute the claim. Since no reliable sources are presented, the claim cannot be evaluated, making the INSUFFICIENT_EVIDENCE verdict the most appropriate."
+    }
+  },
+  {
+    "claim": "Marcus Bentley is a broadcaster.",
+    "gold": "TRUE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The provided evidence consists solely of a failed retrieval error with no substantive information about Marcus Bentley's profession. Without reliable sources confirming his status as a broadcaster, the claim cannot be verified.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The provided evidence consists solely of a failed retrieval error with no substantive information about Marcus Bentley's profession. Without reliable sources confirming his status as a broadcaster, the claim cannot be verified.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 80.0,
+      "judge_rationale": "Both experts presented identical reasoning that the only 'evidence' is a 403 error, which provides no factual information about Marcus Bentley's occupation. Their conclusion that the claim cannot be verified given the lack of reliable sources is appropriate. Since no external corroborating evidence is supplied, the claim remains unverified."
+    }
+  },
+  {
+    "claim": "Jennifer Lopez made a single.",
+    "gold": "TRUE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The provided evidence consists only of a retrieval error and does not contain any information confirming or denying that Jennifer Lopez made a single. Without supporting evidence, the claim cannot be verified.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The provided evidence consists only of a retrieval error and does not contain any information confirming or denying that Jennifer Lopez made a single. Without supporting evidence, the claim cannot be verified.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 85.0,
+      "judge_rationale": "The only provided evidence is a 403 error, which contains no factual information about whether Jennifer Lopez released a single. Both experts correctly identified the lack of usable evidence and concluded that the claim cannot be verified. Their reasoning is identical and equally justified, making either verdict equally supported. Therefore, the appropriate overall judgment is that there is insufficient evidence to assess the claim."
+    }
+  },
+  {
+    "claim": "Vedam was written and directed by Christopher Nolan.",
+    "gold": "FALSE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The provided evidence consists solely of a retrieval error with no content about the film 'Vedam' or Christopher Nolan. Without any supporting or contradictory information, the claim cannot be verified.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The provided evidence consists solely of a retrieval error with no content about the film 'Vedam' or Christopher Nolan. Without any supporting or contradictory information, the claim cannot be verified.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 90.0,
+      "judge_rationale": "Both experts correctly identified that the only provided 'evidence' is a 403 retrieval error, which offers no factual information about the film 'Vedam' or Christopher Nolan's involvement. Since no verifiable source is presented to confirm or refute the claim, the claim cannot be evaluated, making INSUFFICIENT_EVIDENCE the appropriate verdict."
+    }
+  },
+  {
+    "claim": "Starrcade was an annual professional wrestling event that began in 1988.",
+    "gold": "FALSE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE",
+      "INSUFFICIENT_EVIDENCE",
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "science",
+      "pro_rationale": "The provided evidence consists solely of a failed retrieval error with no content about Starrcade. Without any source confirming or refuting the claim that Starrcade was an annual professional wrestling event beginning in 1988, we cannot assess its truthfulness.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "history",
+      "con_rationale": "The provided evidence consists solely of a failed retrieval error with no substantive information about Starrcade's history, so the claim cannot be verified or refuted based on the available evidence.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 85.0,
+      "judge_rationale": "Both experts correctly note that the only provided 'evidence' is a 403 error, offering no substantive information about Starrcade. Their conclusions (INSUFFICIENT_EVIDENCE) are identical, but the History expert's confidence of 0% more accurately reflects the complete lack of data, making that assessment better aligned with the evidence."
+    }
+  },
+  {
+    "claim": "Steve Wozniak was born after the Apple II came out.",
+    "gold": "FALSE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE",
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "technology",
+      "pro_rationale": "No reliable evidence provided regarding Steve Wozniak's birth date or the release date of the Apple II, making it impossible to assess the claim.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The provided evidence contains only a retrieval error and does not include any factual information about Steve Wozniak's birth date or the release date of the Apple II, so the claim cannot be verified or refuted based on the given sources.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 85.0,
+      "judge_rationale": "Both experts correctly identify that the only provided 'evidence' is a 403 error, which contains no factual information about Steve Wozniak's birth date (August 11, 1950) or the Apple II release date (April 1977). Consequently, neither can substantiate or refute the claim, making the claim unassessable with the given sources. Their reasoning aligns, and no alternative evidence is presented, so the appropriate resolution is that the evidence is insufficient."
+    }
+  },
+  {
+    "claim": "John Dolmayan was born on July 15, 1873.",
+    "gold": "FALSE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The only provided evidence is a failed retrieval error from Wikipedia, which contains no information about John Dolmayan's birth date. Without any supporting data, the claim cannot be verified or refuted.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a failed retrieval error from Wikipedia, which contains no information about John Dolmayan's birth date. Without any supporting data, the claim cannot be verified or refuted.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 80.0,
+      "judge_rationale": "Both experts presented identical reasoning based on the same lack of usable evidence\u2014a failed Wikipedia retrieval. No verifiable source is provided to confirm or refute the birth date claim, making the claim unsubstantiated given the available information."
+    }
+  },
+  {
+    "claim": "Despicable Me 2 was directed by a lake.",
+    "gold": "FALSE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The only provided evidence is a failed retrieval error with no content about the director of Despicable Me 2. Without any source confirming or denying the claim, there is insufficient evidence to determine its truthfulness.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a failed retrieval error with no content about the director of Despicable Me 2. Without any source confirming or denying the claim, there is insufficient evidence to determine its truthfulness.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 85.0,
+      "judge_rationale": "The only 'evidence' provided is a 403 error indicating that no content was retrieved. There is no source confirming or refuting the claim that 'Despicable Me 2 was directed by a lake.' Without any verifiable information about the film's director, the claim cannot be evaluated, making the appropriate verdict INSUFFICIENT_EVIDENCE."
+    }
+  },
+  {
+    "claim": "Sikkim is a part of the World Bank.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": true,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE",
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "economics",
+      "pro_rationale": "The provided evidence consists only of a failed retrieval error and does not contain any information confirming or refuting the claim that Sikkim is a part of the World Bank. Without relevant evidence, the claim cannot be evaluated.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only evidence supplied is a failed retrieval error, providing no information to confirm or refute the claim that Sikkim is a part of the World Bank. Without any supporting or contradictory sources, the claim cannot be evaluated.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 80.0,
+      "judge_rationale": "Both experts correctly note that the only provided evidence is a 403 error, offering no information to confirm or refute the claim. However, the ECONOMICS expert supplies a reasoned assessment with a non-zero confidence level, indicating a considered judgment despite the lack of data, whereas the GENERAL expert assigns a 0% confidence, which suggests no evaluative basis. Therefore, the ECONOMICS expert's verdict is better supported."
+    }
+  },
+  {
+    "claim": "Christa McAuliffe taught social studies at Concord High School.",
+    "gold": "TRUE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The provided evidence consists only of a failed retrieval error and does not contain any information confirming or denying that Christa McAuliffe taught social studies at Concord High School. Without reliable sources, the claim cannot be verified.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The provided evidence consists only of a failed retrieval error and does not contain any information confirming or denying that Christa McAuliffe taught social studies at Concord High School. Without reliable sources, the claim cannot be verified.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 95.0,
+      "judge_rationale": "Both experts correctly note that the only provided 'evidence' is a 403 error, which offers no factual information about Christa McAuliffe's employment. Their reasoning is sound and identical, making their verdict equally well\u2011supported. Therefore, the claim cannot be verified with the given material."
+    }
+  },
+  {
+    "claim": "Ron Weasley is a President.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": true,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE",
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "history",
+      "pro_rationale": "The only provided evidence is a failed web request (403 Forbidden) that yields no information about Ron Weasley being a President. No supporting or contradictory evidence is available, so the claim cannot be verified or refuted based on the given data.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a failed retrieval attempt (403 Forbidden) that yields no information about Ron Weasley being a President. Without any supporting or contradictory evidence, we cannot determine the truth of the claim.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 85.0,
+      "judge_rationale": "Both experts correctly identify that the only provided 'evidence' is a failed web request, which yields no information supporting or refuting the claim that Ron Weasley is a President. Since no verifiable sources are available, the claim cannot be confirmed or denied. The consensus between experts makes the insufficient\u2011evidence verdict well\u2011supported, justifying a high confidence level."
+    }
+  },
+  {
+    "claim": "Sheryl Lee has yet to appear in a film as of 2016.",
+    "gold": "FALSE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE",
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "technology",
+      "pro_rationale": "The provided evidence consists solely of a failed retrieval attempt (403 Forbidden) and contains no information about Sheryl Lee's filmography. Without any reliable source confirming or refuting the claim that she had not appeared in a film as of 2016, we cannot assess its truthfulness.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The provided evidence consists solely of a failed retrieval error and contains no information about Sheryl Lee's film appearances up to 2016. Without reliable sources or data, the claim cannot be verified or refuted.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 85.0,
+      "judge_rationale": "Both experts correctly identify that the only provided 'evidence' is a failed HTTP request, which offers no information about Sheryl Lee's filmography. Without any reliable source confirming or denying the claim, the claim cannot be verified. The consensus of both experts on insufficient evidence makes this the most appropriate verdict."
+    }
+  },
+  {
+    "claim": "The Road to El Dorado stars Tim Allen.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": true,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE",
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "science",
+      "pro_rationale": "The only provided evidence is a failed retrieval error with no content confirming or denying Tim Allen's involvement in The Road to El Dorado. Without any reliable source, the claim cannot be verified.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a failed web request (403 Forbidden) with no content about the film's cast. Without reliable sources confirming Tim Allen's involvement, the claim cannot be verified.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 80.0,
+      "judge_rationale": "Both experts base their conclusions on the same lack of substantive evidence\u2014a 403 error with no retrieved content. Their reasoning is identical, and no additional information is provided to favor one over the other. Consequently, the claim cannot be verified, and the consensus of INSUFFICIENT_EVIDENCE is the most appropriate resolution."
+    }
+  }
+]

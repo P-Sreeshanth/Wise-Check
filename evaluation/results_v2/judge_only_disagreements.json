@@ -1,0 +1,2032 @@
+[
+  {
+    "claim": "Tilda Swinton is a vegan.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": true,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The only provided evidence is a single FEVER cache entry stating that Tilda Swinton is a vegan, with a moderate trust rating (0.5). This single, moderately trusted source is not strong enough to conclusively verify the claim.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a single FEVER cache entry stating that Tilda Swinton is a vegan, with a moderate trust rating (0.5). This single, moderately trusted source is not strong enough to conclusively verify the claim.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "Both experts present identical reasoning: the only source is a single FEVER cache entry with a moderate trust rating (0.5). This single, moderately trusted piece of evidence does not meet the threshold for confirming the claim, making the claim unsupported. Since the experts' analyses are identical, neither is better supported than the other, and the appropriate overall judgment is that the evidence is insufficient."
+    }
+  },
+  {
+    "claim": "There is a capital called Mogadishu.",
+    "gold": "TRUE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The only provided evidence is a FEVER cache entry stating 'There is a capital called Mogadishu' with a trust score of 0.5, which is moderate and does not meet a high reliability threshold. Given the instruction to return INSUFFICIENT_EVIDENCE when evidence is weak, the claim cannot be conclusively verified based on the supplied evidence alone.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a FEVER cache entry stating 'There is a capital called Mogadishu' with a trust score of 0.5, which is moderate and does not meet a high reliability threshold. Given the instruction to return INSUFFICIENT_EVIDENCE when evidence is weak, the claim cannot be conclusively verified based on the supplied evidence alone.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 85.0,
+      "judge_rationale": "Both experts present identical reasoning and verdict, citing the same FEVER cache entry with a moderate trust score (0.5). Given the instruction to deem evidence weak as insufficient, their shared conclusion is consistent and equally justified. No expert provides a stronger argument or additional evidence to favor an alternative verdict."
+    }
+  },
+  {
+    "claim": "Andrew Kevin Walker is only Chinese.",
+    "gold": "FALSE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The only provided evidence is a single FEVER cache entry stating the claim with a trust score of 0.5, which is weak and not corroborated by reliable sources. No strong evidence is presented to confirm or refute the claim.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a single FEVER cache entry stating the claim with a trust score of 0.5, which is weak and not corroborated by reliable sources. No strong evidence is presented to confirm or refute the claim.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 80.0,
+      "judge_rationale": "Both experts presented identical verdicts and reasoning, citing only a single weak FEVER cache entry with a low trust score and no corroborating reliable sources. Since the evidence is insufficient to confirm or refute the claim, the consensus verdict of INSUFFICIENT_EVIDENCE is well\u2011supported."
+    }
+  },
+  {
+    "claim": "The Cretaceous ended.",
+    "gold": "TRUE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The provided evidence is merely a cached reference stating the claim without any supporting details or reliable source. It does not substantiate the factual status of the claim, so there is insufficient evidence to determine its truthfulness.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The provided evidence is merely a cached reference stating the claim without any supporting details or reliable source. It does not substantiate the factual status of the claim, so there is insufficient evidence to determine its truthfulness.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "Both experts provided identical assessments, noting that the only evidence is a cached reference lacking supporting details or reliable sources. Given the supplied evidence, there is indeed insufficient information to verify the claim, making their shared verdict the better-supported one."
+    }
+  },
+  {
+    "claim": "CBS is the network that aired The Millers.",
+    "gold": "TRUE",
+    "pred": "TRUE",
+    "correct": true,
+    "expert_verdicts": [
+      "TRUE",
+      "TRUE"
+    ],
+    "debate": {
+      "pro_verdict": "TRUE",
+      "pro_expert": "technology",
+      "pro_rationale": "The provided FEVER evidence directly states that CBS is the network that aired The Millers. Although the evidence has a moderate trust level (0.5), there is no contradictory information, so the claim is supported with moderate confidence.",
+      "con_verdict": "TRUE",
+      "con_expert": "general",
+      "con_rationale": "The provided evidence explicitly states that CBS is the network that aired The Millers. Although the source trust level is moderate (0.5), the statement directly supports the claim, leading to a reasonable confidence in its truthfulness.",
+      "judge_verdict": "TRUE",
+      "judge_confidence": 68.0,
+      "judge_rationale": "Both experts rely on the same FEVER evidence that explicitly states CBS aired The Millers. The evidence is direct and uncontradicted, giving solid support for the claim. Since neither expert provides additional distinct justification, their support is equivalent; thus the claim is judged TRUE with moderate confidence reflecting the evidence's moderate trust level."
+    }
+  },
+  {
+    "claim": "Sim\u00f3n Bol\u00edvar is only known as Sim\u00f3n Bol\u00edvar.",
+    "gold": "FALSE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The only provided evidence is a FEVER cache entry that repeats the claim without supporting sources or additional information. It does not substantiate that Sim\u00f3n Bol\u00edvar is known exclusively by that name, nor does it address known alternative names such as 'El Libertador.' Therefore, there is insufficient evidence to verify the claim.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a FEVER cache entry that repeats the claim without supporting sources or additional information. It does not substantiate that Sim\u00f3n Bol\u00edvar is known exclusively by that name, nor does it address known alternative names such as 'El Libertador.' Therefore, there is insufficient evidence to verify the claim.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "Both experts present identical reasoning: the only evidence is a FEVER cache entry that merely repeats the claim without any supporting source or context. No external references are provided to confirm that Sim\u00f3n Bol\u00edvar is known exclusively by that name, nor to address known alternative names such as \"El Libertador.\" Given the lack of substantive evidence, the claim cannot be verified or falsified, making the INSUFFICIENT_EVIDENCE verdict the most appropriate."
+    }
+  },
+  {
+    "claim": "Colin Kaepernick became a starter during the 49ers 63rd season in the Republican Party.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": true,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE",
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "science",
+      "pro_rationale": "The provided evidence only indicates that Colin Kaepernick became a starter for the 49ers, without any information about the team's 63rd season or any connection to the Republican Party. Therefore, there is insufficient evidence to assess the full claim.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The provided evidence only supports that Colin Kaepernick became a starter for the 49ers, and does not address the claim that this occurred during the team's 63rd season or that it was \"in the Republican Party.\" Without evidence for these additional components, the claim cannot be verified or refuted based on the given information.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 80.0,
+      "judge_rationale": "Both experts reached the same conclusion\u2014insufficient evidence\u2014to assess the claim, and their reasoning correctly identifies that the provided evidence only confirms Kaepernick became a starter for the 49ers, without addressing the 63rd season or any link to the Republican Party. Since neither expert offers additional justification beyond this shared analysis, their verdicts are equally supported, leading to a consolidated INSUFFICIENT_EVIDENCE judgment with high confidence."
+    }
+  },
+  {
+    "claim": "Hot Right Now is mistakenly attributed to DJ Fresh.",
+    "gold": "FALSE",
+    "pred": "TRUE",
+    "correct": false,
+    "expert_verdicts": [
+      "TRUE"
+    ],
+    "debate": {
+      "pro_verdict": "TRUE",
+      "pro_expert": "general",
+      "pro_rationale": "The provided FEVER evidence explicitly states that 'Hot Right Now' is mistakenly attributed to DJ Fresh, directly supporting the claim. Although the source has a moderate trust rating (0.5) and is the sole piece of evidence, it is sufficient to affirm the claim as true with moderate confidence.",
+      "con_verdict": "TRUE",
+      "con_expert": "general",
+      "con_rationale": "The provided FEVER evidence explicitly states that 'Hot Right Now' is mistakenly attributed to DJ Fresh, directly supporting the claim. Although the source has a moderate trust rating (0.5) and is the sole piece of evidence, it is sufficient to affirm the claim as true with moderate confidence.",
+      "judge_verdict": "TRUE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "The sole FEVER evidence explicitly states that 'Hot Right Now' is mistakenly attributed to DJ Fresh, directly supporting the claim. Although the source has a moderate trust rating (0.5) and no additional corroborating evidence is provided, the statement is clear and unambiguous, justifying a true verdict with moderate confidence."
+    }
+  },
+  {
+    "claim": "Marcus Bentley is a broadcaster.",
+    "gold": "TRUE",
+    "pred": "TRUE",
+    "correct": true,
+    "expert_verdicts": [
+      "TRUE"
+    ],
+    "debate": {
+      "pro_verdict": "TRUE",
+      "pro_expert": "general",
+      "pro_rationale": "The provided evidence from the FEVER cache explicitly states that Marcus Bentley is a broadcaster. Although the trust level of the source is moderate (0.5), it directly supports the claim, and there is no contradictory information presented.",
+      "con_verdict": "TRUE",
+      "con_expert": "general",
+      "con_rationale": "The provided evidence from the FEVER cache explicitly states that Marcus Bentley is a broadcaster. Although the trust level of the source is moderate (0.5), it directly supports the claim, and there is no contradictory information presented.",
+      "judge_verdict": "TRUE",
+      "judge_confidence": 75.0,
+      "judge_rationale": "Both experts rely on the same FEVER cache evidence that explicitly states Marcus Bentley is a broadcaster. The source has a moderate trust level (0.5) but provides a direct assertion with no contradictory information. Since the evidence directly supports the claim and both experts concur, the claim is judged true with moderate-to-high confidence."
+    }
+  },
+  {
+    "claim": "Jennifer Lopez made a single.",
+    "gold": "TRUE",
+    "pred": "TRUE",
+    "correct": true,
+    "expert_verdicts": [
+      "TRUE"
+    ],
+    "debate": {
+      "pro_verdict": "TRUE",
+      "pro_expert": "general",
+      "pro_rationale": "The provided FEVER evidence explicitly states 'Jennifer Lopez made a single,' directly supporting the claim.",
+      "con_verdict": "TRUE",
+      "con_expert": "general",
+      "con_rationale": "The provided FEVER evidence explicitly states 'Jennifer Lopez made a single,' directly supporting the claim.",
+      "judge_verdict": "TRUE",
+      "judge_confidence": 80.0,
+      "judge_rationale": "Both experts cite the same FEVER evidence, which explicitly states that 'Jennifer Lopez made a single.' This direct statement directly supports the claim, and there is no contradictory evidence. The identical reasoning and evidence from both experts indicate strong support, justifying a high confidence level."
+    }
+  },
+  {
+    "claim": "Vedam was written and directed by Christopher Nolan.",
+    "gold": "FALSE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The only provided evidence is a low-trust cached statement that Vedam was written and directed by 'Christopher Nola' (likely a typo). This source has a trust rating of 0.5 and does not constitute reliable confirmation. No strong evidence is given to verify or refute the claim, so the evidence is insufficient to determine the truth of the statement.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a low-trust cached statement that Vedam was written and directed by 'Christopher Nola' (likely a typo). This source has a trust rating of 0.5 and does not constitute reliable confirmation. No strong evidence is given to verify or refute the claim, so the evidence is insufficient to determine the truth of the statement.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 80.0,
+      "judge_rationale": "Both experts present identical reasoning: the only evidence is a low\u2011trust cached statement with a likely typo ('Christopher Nola'), which does not reliably confirm the claim. No additional credible sources are provided to verify or refute the statement. Since the evidence is weak and both experts' analyses are the same, the verdict of INSUFFICIENT_EVIDENCE is the most appropriate."
+    }
+  },
+  {
+    "claim": "Starrcade was an annual professional wrestling event that began in 1988.",
+    "gold": "FALSE",
+    "pred": "PARTIALLY_TRUE",
+    "correct": false,
+    "expert_verdicts": [
+      "PARTIALLY_TRUE",
+      "PARTIALLY_TRUE",
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "PARTIALLY_TRUE",
+      "pro_expert": "science",
+      "pro_rationale": "The provided evidence indicates that Starrcade was an annual professional wrestling event, supporting that part of the claim. However, the evidence does not mention the year it began, so there is insufficient support for the claim that it began in 1988.",
+      "con_verdict": "PARTIALLY_TRUE",
+      "con_expert": "history",
+      "con_rationale": "The provided evidence confirms that Starrcade was an annual professional wrestling event, but it does not contain any information about the year it began. Therefore, the claim is only partially supported by the evidence.",
+      "judge_verdict": "PARTIALLY_TRUE",
+      "judge_confidence": 65.0,
+      "judge_rationale": "The evidence confirms that Starrcade was an annual professional wrestling event, supporting that portion of the claim. However, it provides no information about the event's start year, leaving the claim that it began in 1988 unsupported. Both experts reached the same conclusion, and the higher confidence rating (65) reflects the stronger justification."
+    }
+  },
+  {
+    "claim": "Steve Wozniak was born after the Apple II came out.",
+    "gold": "FALSE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE",
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "technology",
+      "pro_rationale": "The provided evidence does not contain any factual information about Steve Wozniak's birth date or the release date of the Apple II, so the claim cannot be verified.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The provided evidence only references a FEVER cache entry with a trust score but does not contain any factual information about Steve Wozniak's birth date or the release date of the Apple II. Without concrete data, the claim cannot be verified.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 90.0,
+      "judge_rationale": "The provided evidence contains only a reference to a FEVER cache entry and does not include any factual data about Steve Wozniak's birth date or the Apple II release date. Therefore the claim cannot be verified. Expert TECHNOLOGY correctly assigns a verdict of INSUFFICIENT_EVIDENCE with 0% confidence, reflecting the complete lack of supporting information. Expert GENERAL also concludes INSUFFICIENT_EVIDENCE but assigns an unwarranted 50% confidence despite the same lack of data. Consequently, TECHNOLOGY's verdict is better supported."
+    }
+  },
+  {
+    "claim": "John Dolmayan was born on July 15, 1873.",
+    "gold": "FALSE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The only provided evidence is a single FEVER cache entry stating that John Dolmayan was born on July 15, 1873, with a trust rating of 0.5. This source alone is not strong enough to conclusively verify the claim, and no additional corroborating evidence is given. Therefore, the evidence is considered insufficient to determine the truth of the claim.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a single FEVER cache entry stating that John Dolmayan was born on July 15, 1873, with a trust rating of 0.5. This source alone is not strong enough to conclusively verify the claim, and no additional corroborating evidence is given. Therefore, the evidence is considered insufficient to determine the truth of the claim.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 90.0,
+      "judge_rationale": "Both experts present identical reasoning and conclusions, noting that the sole piece of evidence is a single FEVER cache entry with a low trust rating (0.5). No additional corroborating sources are provided, making the evidence inadequate to confirm or refute the claim. Consequently, the experts' verdict of INSUFFICIENT_EVIDENCE is equally well\u2011supported."
+    }
+  },
+  {
+    "claim": "Despicable Me 2 was directed by a lake.",
+    "gold": "FALSE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The only provided evidence is a cached claim stating 'Despicable Me 2 was directed by a lake,' which does not constitute reliable verification or refutation. No credible source is given to confirm or deny the claim, so the evidence is insufficient to determine its truthfulness.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a cached claim stating 'Despicable Me 2 was directed by a lake,' which does not constitute reliable verification or refutation. No credible source is given to confirm or deny the claim, so the evidence is insufficient to determine its truthfulness.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 90.0,
+      "judge_rationale": "Both experts presented identical reasoning that the only evidence is a cached claim lacking any reliable source, which does not allow verification or refutation of the statement. Since no credible evidence is provided, their shared verdict of INSUFFICIENT_EVIDENCE is equally well supported."
+    }
+  },
+  {
+    "claim": "Sikkim is a part of the World Bank.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": true,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE",
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "economics",
+      "pro_rationale": "The only provided evidence is a single cached statement with a low trust score (0.5) asserting that Sikkim is part of the World Bank. This evidence is weak and does not reliably support or refute the claim. No additional credible evidence is given, so a definitive judgment cannot be made.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a low\u2011trust FEVER cache entry stating the claim, which is not a reliable source. No credible evidence confirms that Sikkim, a state of India, is a member or part of the World Bank, an institution composed of sovereign nations. Therefore, the evidence is insufficient to verify the claim.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 78.0,
+      "judge_rationale": "Both experts conclude that the single low\u2011trust FEVER cache entry does not provide reliable verification that Sikkim is part of the World Bank. No additional credible sources are presented, and the claim contradicts known facts about the World Bank's membership (sovereign states, not sub\u2011national regions). Therefore the evidence is insufficient to affirm or refute the claim, and the experts' consensus on INSUFFICIENT_EVIDENCE is well\u2011supported."
+    }
+  },
+  {
+    "claim": "Christa McAuliffe taught social studies at Concord High School.",
+    "gold": "TRUE",
+    "pred": "TRUE",
+    "correct": true,
+    "expert_verdicts": [
+      "TRUE"
+    ],
+    "debate": {
+      "pro_verdict": "TRUE",
+      "pro_expert": "general",
+      "pro_rationale": "The provided FEVER evidence directly states that Christa McAuliffe taught social studies at Concord, which aligns with the claim that she taught social studies at Concord High School. The evidence has a moderate trust level (0.5), supporting the claim but indicating some uncertainty, leading to a confidence rating of 70.",
+      "con_verdict": "TRUE",
+      "con_expert": "general",
+      "con_rationale": "The provided FEVER evidence directly states that Christa McAuliffe taught social studies at Concord, which aligns with the claim that she taught social studies at Concord High School. The evidence has a moderate trust level (0.5), supporting the claim but indicating some uncertainty, leading to a confidence rating of 70.",
+      "judge_verdict": "TRUE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "The FEVER evidence explicitly states that Christa McAuliffe taught social studies at Concord. While it does not specify \"High School,\" the most common reference to \"Concord\" in this context is Concord High School, making the evidence sufficiently supportive of the claim. The evidence has a moderate trust level (0.5), justifying a confidence of 70%."
+    }
+  },
+  {
+    "claim": "Ron Weasley is a President.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": true,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE",
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "history",
+      "pro_rationale": "The only evidence provided is a cached reference indicating the claim 'Ron Weasley is a President' without any supporting factual information. This evidence does not substantiate the claim, nor does it refute it, and no reliable documentation is presented. Therefore, there is insufficient evidence to determine the truth of the statement.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a FEVER cache entry indicating a related claim with a trust score of 0.5, which is weak and does not constitute reliable verification that Ron Weasley is a President. No strong or authoritative source is presented to confirm the claim.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 80.0,
+      "judge_rationale": "Both experts independently concluded that the sole piece of evidence\u2014a FEVER cache entry\u2014lacks any substantive, reliable information to confirm or refute the claim that Ron Weasley is a President. Their reasoning is identical and mutually reinforcing, indicating a clear consensus that the available evidence is inadequate. Therefore, the appropriate overall judgment is INSUFFICIENT_EVIDENCE with high confidence due to expert agreement."
+    }
+  },
+  {
+    "claim": "Sheryl Lee has yet to appear in a film as of 2016.",
+    "gold": "FALSE",
+    "pred": "FALSE",
+    "correct": true,
+    "expert_verdicts": [
+      "TRUE",
+      "FALSE"
+    ],
+    "debate": {
+      "pro_verdict": "TRUE",
+      "pro_expert": "technology",
+      "pro_rationale": "The provided FEVER cache evidence explicitly states that Sheryl Lee had not appeared in a film as of 2016. No contradictory evidence is presented, supporting the claim.",
+      "con_verdict": "FALSE",
+      "con_expert": "general",
+      "con_rationale": "The claim states that Sheryl Lee had not appeared in any film as of 2016. However, Sheryl Lee starred in the feature film \"Twin Peaks: Fire Walk with Me\" (1992) and other movies prior to 2016, demonstrating she had film appearances well before that year. The provided FEVER evidence asserting the opposite is weak (trust 0.5) and contradicts established filmography records, so the claim is false.",
+      "judge_verdict": "FALSE",
+      "judge_confidence": 85.0,
+      "judge_rationale": "Sheryl Lee's documented filmography includes multiple film appearances prior to 2016, most notably the feature film \"Twin Peaks: Fire Walk with Me\" (1992) and other movies. This reliable, publicly verifiable information directly contradicts the claim. The FEVER cache evidence cited by the TECHNOLOGY expert is weak (trust 0.5) and does not outweigh established film records. Therefore, the claim that she had not appeared in a film as of 2016 is false."
+    }
+  },
+  {
+    "claim": "The Road to El Dorado stars Tim Allen.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "TRUE",
+    "correct": false,
+    "expert_verdicts": [
+      "TRUE",
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "TRUE",
+      "pro_expert": "science",
+      "pro_rationale": "The provided evidence explicitly states that Tim Allen stars in 'The Road to El Dorado.' Although the source has a moderate trust level (0.5), there is no contradictory information, supporting the claim as true with moderate confidence.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a single cached source stating that Tim Allen stars in The Road to El Dorado, with a moderate trust level (0.5). This evidence is not strong enough to conclusively confirm the claim, and there is no additional corroborating or contradictory evidence given. Therefore, the claim cannot be verified with sufficient confidence.",
+      "judge_verdict": "TRUE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "A single FEVER cache entry explicitly states that Tim Allen stars in 'The Road to El Dorado' and there is no contradictory evidence presented. While the source has a moderate trust level (0.5) and the evidence base is limited, it directly supports the claim, making a TRUE verdict with moderate confidence appropriate. The GENERAL expert's claim of insufficient evidence is overly cautious given the explicit statement supporting the claim."
+    }
+  },
+  {
+    "claim": "The heart beats at a resting rate close to 22 beats per minute.",
+    "gold": "FALSE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The only provided evidence is a low-trust source (trust: 0.5) stating the heart beats at about 22 beats per minute. This evidence is weak and not corroborated by reliable data, so there is insufficient reliable evidence to confirm or refute the claim.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a low-trust source (trust: 0.5) stating the heart beats at about 22 beats per minute. This evidence is weak and not corroborated by reliable data, so there is insufficient reliable evidence to confirm or refute the claim.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "Both experts present identical reasoning, concluding that the only available source is low\u2011trust (trust 0.5) and does not provide reliable corroboration. Since no high\u2011quality evidence is offered to support or refute the claim, the appropriate judgment is that the evidence is insufficient. The consensus between the experts further supports this assessment."
+    }
+  },
+  {
+    "claim": "Tool has won three Oscars.",
+    "gold": "FALSE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The only provided evidence is a cached claim stating that Tool has won three Oscars, with a trust rating of 0.5. This single source does not constitute reliable verification, and no additional corroborating evidence is given. Therefore, there is insufficient evidence to confirm or refute the claim.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a cached claim stating that Tool has won three Oscars, with a trust rating of 0.5. This single source does not constitute reliable verification, and no additional corroborating evidence is given. Therefore, there is insufficient evidence to confirm or refute the claim.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "Both experts present identical reasoning: the only evidence is a single cached claim with a low trust rating (0.5). This does not meet the standard for reliable verification, and no additional corroborating sources are provided. Therefore, the claim cannot be confirmed or refuted with the available evidence."
+    }
+  },
+  {
+    "claim": "Youtube is not a website.",
+    "gold": "FALSE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The only provided evidence is a cached claim stating 'Youtube is not a website' with a trust rating of 0.5, which does not constitute reliable verification of the claim. No credible sources or factual data are presented to confirm or refute the statement, so the evidence is insufficient to determine the truthfulness of the claim.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a cached claim stating 'Youtube is not a website' with a trust rating of 0.5, which does not constitute reliable verification of the claim. No credible sources or factual data are presented to confirm or refute the statement, so the evidence is insufficient to determine the truthfulness of the claim.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 85.0,
+      "judge_rationale": "Both experts present identical reasoning and conclusions, citing only a low\u2011trust cached claim without any credible sources. Since the provided evidence does not substantiate or refute the claim that YouTube is not a website, the experts' verdicts are equally supported, and the appropriate overall assessment is that the evidence is insufficient."
+    }
+  },
+  {
+    "claim": "Psych is a required course in California.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": true,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The only provided evidence is a cached reference stating 'Psych is a required course in California' with a trust level of 0.5, which lacks detail about the context (e.g., high school graduation, college degree, specific program) and does not come from a verifiable authoritative source. Without additional reliable information, the claim cannot be confirmed or refuted.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a cached reference stating 'Psych is a required course in California' with a trust level of 0.5, which lacks detail about the context (e.g., high school graduation, college degree, specific program) and does not come from a verifiable authoritative source. Without additional reliable information, the claim cannot be confirmed or refuted.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 80.0,
+      "judge_rationale": "Both experts present identical reasoning and rely on a single cached reference with low trust (0.5) that lacks context and authoritative sourcing. No additional evidence clarifies whether the claim refers to high school, college, or specific licensing requirements. Therefore, the claim cannot be confirmed or refuted, and the experts' verdicts are equally justified. The appropriate resolution is INSUFFICIENT_EVIDENCE."
+    }
+  },
+  {
+    "claim": "Raees (film) stars a Buddhist.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": true,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE",
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "science",
+      "pro_rationale": "The only provided evidence is a cached claim with a trust score of 0.5, which is moderate and does not constitute reliable verification that any cast member of the film Raees is a Buddhist. No additional corroborating sources are given, so the claim cannot be confirmed or refuted with sufficient confidence.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a cached FEVER claim with a trust score of 0.5, which is not strong enough to confirm or refute the statement. No reliable sources or additional information about the religious affiliation of any cast member of Raees are presented.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 80.0,
+      "judge_rationale": "Both experts base their judgments on the same single FEVER cache entry with a moderate trust score (0.5) and note the lack of additional corroborating sources. Their reasoning is identical, indicating no clear advantage for either. Consequently, the claim cannot be verified or refuted with the available evidence, leading to an overall INSUFFICIENT_EVIDENCE verdict with increased confidence due to expert consensus."
+    }
+  },
+  {
+    "claim": "2015 was the year when the principal photography of The Disaster Aritst (film) started.",
+    "gold": "TRUE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE",
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "science",
+      "pro_rationale": "The provided evidence is a truncated snippet that mentions '2015 was the year when the principal photography o' but does not specify the film title or confirm that it refers to 'The Disaster Aritst'. The trust level of the source is moderate (0.5) and the information is incomplete, so there is not enough reliable evidence to verify the claim.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The provided evidence is a truncated cached snippet that mentions 2015 in relation to principal photography, but it does not clearly confirm that principal photography for 'The Disaster Artist' began in 2015. The trust level of the source is moderate (0.5) and the information is incomplete, so there is insufficient evidence to verify the claim.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "Both experts correctly note that the provided snippet is truncated and does not explicitly link the 2015 principal photography date to 'The Disaster Artist'. Their reasoning is essentially identical, and neither offers additional evidence or stronger justification. Therefore, the consensus that the evidence is insufficient is the most reliable assessment."
+    }
+  },
+  {
+    "claim": "There is a British actor name Marcus Bentley.",
+    "gold": "TRUE",
+    "pred": "TRUE",
+    "correct": true,
+    "expert_verdicts": [
+      "TRUE"
+    ],
+    "debate": {
+      "pro_verdict": "TRUE",
+      "pro_expert": "general",
+      "pro_rationale": "The provided evidence explicitly states that there is a British actor named Marcus Bentley. Although the source has a moderate trust level (0.5), the statement directly supports the claim, leading to a conclusion that the claim is true with moderate confidence.",
+      "con_verdict": "TRUE",
+      "con_expert": "general",
+      "con_rationale": "The provided evidence explicitly states that there is a British actor named Marcus Bentley. Although the source has a moderate trust level (0.5), the statement directly supports the claim, leading to a conclusion that the claim is true with moderate confidence.",
+      "judge_verdict": "TRUE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "Both experts rely on the same FEVER evidence, which explicitly states that Marcus Bentley is a British actor. The source has a moderate trust level (0.5), providing direct support for the claim but not high certainty. Consequently, the claim is judged true with moderate confidence."
+    }
+  },
+  {
+    "claim": "Bruce Shand was born on September 22nd, 1917.",
+    "gold": "FALSE",
+    "pred": "TRUE",
+    "correct": false,
+    "expert_verdicts": [
+      "TRUE"
+    ],
+    "debate": {
+      "pro_verdict": "TRUE",
+      "pro_expert": "general",
+      "pro_rationale": "The provided evidence explicitly states that Bruce Shand was born on September 22, 1917. Although the source has a moderate trust rating (0.5), it directly supports the claim, allowing a reasonable level of confidence in its truthfulness.",
+      "con_verdict": "TRUE",
+      "con_expert": "general",
+      "con_rationale": "The provided evidence explicitly states that Bruce Shand was born on September 22, 1917. Although the source has a moderate trust rating (0.5), it directly supports the claim, allowing a reasonable level of confidence in its truthfulness.",
+      "judge_verdict": "TRUE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "The sole piece of evidence from the FEVER cache explicitly states Bruce Shand's birthdate as September 22, 1917. While the source has a moderate trust rating (0.5), the direct statement aligns with the claim, justifying a reasonable confidence level of around 70%. Both experts present identical reasoning, and no contradictory evidence is provided."
+    }
+  },
+  {
+    "claim": "Drake Bell put out an extended play in 2011.",
+    "gold": "TRUE",
+    "pred": "TRUE",
+    "correct": true,
+    "expert_verdicts": [
+      "TRUE"
+    ],
+    "debate": {
+      "pro_verdict": "TRUE",
+      "pro_expert": "general",
+      "pro_rationale": "The provided FEVER cache source directly states that Drake Bell put out an extended play in 2011. Although the source has a moderate trust rating (0.5), it directly supports the claim, leading to a verdict of true with moderate confidence.",
+      "con_verdict": "TRUE",
+      "con_expert": "general",
+      "con_rationale": "The provided FEVER cache source directly states that Drake Bell put out an extended play in 2011. Although the source has a moderate trust rating (0.5), it directly supports the claim, leading to a verdict of true with moderate confidence.",
+      "judge_verdict": "TRUE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "Both experts present identical reasoning and cite the same FEVER cache source, which explicitly states that Drake Bell released an EP in 2011. The source has a moderate trust rating (0.5), justifying a moderate confidence level. Since the evidence directly supports the claim and there is no contradictory information, the consensus verdict of TRUE is well\u2011supported."
+    }
+  },
+  {
+    "claim": "Miracle at St. Anna only tells the story of four cats.",
+    "gold": "FALSE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The only provided evidence is a truncated snippet from a FEVER cache that reads 'Miracle at St. Anna only tells the story of four c', which is incomplete and ambiguous. It does not clearly confirm that the story involves four cats, nor does it come from a reliable source. Therefore, there is not enough evidence to verify the claim.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a truncated snippet from a FEVER cache that reads 'Miracle at St. Anna only tells the story of four c', which is incomplete and ambiguous. It does not clearly confirm that the story involves four cats, nor does it come from a reliable source. Therefore, there is not enough evidence to verify the claim.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "The only evidence is a truncated snippet ('Miracle at St. Anna only tells the story of four c') that does not clearly specify 'cats' and lacks context or source reliability. This ambiguity prevents verification of the claim, making the evidence insufficient."
+    }
+  },
+  {
+    "claim": "Caroline Kennedy is American.",
+    "gold": "TRUE",
+    "pred": "TRUE",
+    "correct": true,
+    "expert_verdicts": [
+      "TRUE"
+    ],
+    "debate": {
+      "pro_verdict": "TRUE",
+      "pro_expert": "general",
+      "pro_rationale": "The provided FEVER evidence explicitly states that Caroline Kennedy is American. This aligns with widely known biographical information that she was born in the United States as the daughter of President John F. Kennedy, confirming the claim.",
+      "con_verdict": "TRUE",
+      "con_expert": "general",
+      "con_rationale": "The provided FEVER evidence explicitly states that Caroline Kennedy is American. This aligns with widely known biographical information that she was born in the United States as the daughter of President John F. Kennedy, confirming the claim.",
+      "judge_verdict": "TRUE",
+      "judge_confidence": 95.0,
+      "judge_rationale": "Both experts cite the same FEVER evidence, which directly states that Caroline Kennedy is American. This aligns with widely known biographical facts (her birth in the United States and her status as the daughter of President John F. Kennedy). The evidence is explicit and reliable, fully supporting the claim."
+    }
+  },
+  {
+    "claim": "A monk only avoids practicing religious asceticism.",
+    "gold": "FALSE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The only provided evidence is a FEVER cache entry with low trust (0.5) that merely references the claim without supporting it. No reliable source confirms that monks avoid practicing religious asceticism; in fact, common knowledge describes monks as practitioners of asceticism. Given the lack of credible evidence, we cannot determine the claim's truthfulness.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a FEVER cache entry with low trust (0.5) that merely references the claim without supporting it. No reliable source confirms that monks avoid practicing religious asceticism; in fact, common knowledge describes monks as practitioners of asceticism. Given the lack of credible evidence, we cannot determine the claim's truthfulness.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 35.0,
+      "judge_rationale": "Both experts present identical reasoning and rely solely on a low\u2011trust FEVER cache entry that does not substantiate the claim. No reliable sources are provided to confirm or refute the statement that a monk only avoids practicing religious asceticism. Consequently, the evidence is insufficient to reach a definitive true/false judgment."
+    }
+  },
+  {
+    "claim": "The Mod Squad is a series that fits into the genre of crime drama.",
+    "gold": "TRUE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "TRUE"
+    ],
+    "debate": {
+      "pro_verdict": "TRUE",
+      "pro_expert": "general",
+      "pro_rationale": "The provided evidence explicitly states that 'The Mod Squad is a series that fits into the genre,' which aligns with the claim that it is a crime drama. Although the source has a moderate trust level (0.5), the statement directly supports the claim.",
+      "con_verdict": "TRUE",
+      "con_expert": "general",
+      "con_rationale": "The provided evidence explicitly states that 'The Mod Squad is a series that fits into the genre,' which aligns with the claim that it is a crime drama. Although the source has a moderate trust level (0.5), the statement directly supports the claim.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "The provided evidence only states that 'The Mod Squad is a series that fits into the genre' without specifying which genre. Since the claim asserts that the series belongs to the crime drama genre, the evidence does not directly support or refute this specific classification. Therefore, there is insufficient evidence to confirm the claim."
+    }
+  },
+  {
+    "claim": "Congressional Space Medal of Honor is the highest award given only to astronauts by NASA.",
+    "gold": "TRUE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE",
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "history",
+      "pro_rationale": "The provided evidence only states that the Congressional Space Medal of Honor is the highest, without specifying that it is awarded solely by NASA or exclusively to astronauts. Additional reliable sources are needed to confirm the claim's accuracy regarding the awarding authority and eligibility.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The provided evidence only states that the Congressional Space Medal of Honor is the highest (presumably among space-related awards) but does not confirm that it is awarded exclusively to astronauts by NASA. The claim includes additional specifics (exclusivity to astronauts and issuance by NASA) that are not supported by the given evidence, making the evidence insufficient to verify the full claim.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "Both experts correctly note that the provided evidence only confirms the Congressional Space Medal of Honor as the highest space-related award, but does not address whether it is awarded solely by NASA or exclusively to astronauts. Since the claim includes additional specifics not supported by the evidence, the appropriate judgment is insufficient evidence. The consensus of both experts strengthens this assessment."
+    }
+  },
+  {
+    "claim": "Diwali originated in India.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "TRUE",
+    "correct": false,
+    "expert_verdicts": [
+      "TRUE"
+    ],
+    "debate": {
+      "pro_verdict": "TRUE",
+      "pro_expert": "general",
+      "pro_rationale": "The provided evidence explicitly states that Diwali originated in India, directly supporting the claim.",
+      "con_verdict": "TRUE",
+      "con_expert": "general",
+      "con_rationale": "The provided evidence explicitly states that Diwali originated in India, directly supporting the claim.",
+      "judge_verdict": "TRUE",
+      "judge_confidence": 80.0,
+      "judge_rationale": "Both experts cite the same FEVER evidence set that explicitly states Diwali originated in India, and their reasoning aligns. The evidence directly supports the claim, and there is no contradictory information, making the TRUE verdict well\u2011supported."
+    }
+  },
+  {
+    "claim": "Alice Cooper has been working in his field for over 50 years.",
+    "gold": "TRUE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE",
+      "TRUE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "history",
+      "pro_rationale": "The provided evidence is truncated and only partially shows the claim that Alice Cooper has been working in his field for over 50 years. It lacks complete context or corroborating details, making it insufficient to verify the claim definitively.",
+      "con_verdict": "TRUE",
+      "con_expert": "general",
+      "con_rationale": "The provided FEVER evidence snippet states that Alice Cooper has been working in his field for over (presumably 50) years, directly supporting the claim. Although the snippet is truncated and the source trust level is moderate (0.5), it aligns with the claim, justifying a TRUE verdict with moderate confidence.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 65.0,
+      "judge_rationale": "The only evidence provided is a truncated FEVER snippet that reads \"Alice Cooper has been working in his field for ove...\". While it suggests a duration exceeding some threshold, the missing portion prevents confirmation that the figure is specifically \"over 50 years\". Without the complete numeric detail, the claim cannot be definitively verified, making the cautious INSUFFICIENT_EVIDENCE assessment more appropriate than a TRUE verdict."
+    }
+  },
+  {
+    "claim": "Palo Alto, California is 50 miles from the San Francisco Bay Area.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": true,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The provided evidence is a low-trust cached snippet that ambiguously mentions Palo Alto being 50 miles from 'San Fra', likely referring to San Francisco, not the broader San Francisco Bay Area. It does not reliably confirm the claim, and Palo Alto is generally considered part of the Bay Area, making the 50\u2011mile distance claim questionable. Due to the weak and unclear evidence, a definitive true/false assessment cannot be made.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The provided evidence is a low-trust cached snippet that ambiguously mentions Palo Alto being 50 miles from 'San Fra', likely referring to San Francisco, not the broader San Francisco Bay Area. It does not reliably confirm the claim, and Palo Alto is generally considered part of the Bay Area, making the 50\u2011mile distance claim questionable. Due to the weak and unclear evidence, a definitive true/false assessment cannot be made.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "Both experts present identical reasoning that the only available evidence is a low\u2011trust cached snippet that ambiguously references 'San Fra' and does not clearly establish the distance between Palo Alto and the San Francisco Bay Area. The snippet fails to confirm whether the 50\u2011mile figure pertains to the Bay Area as a whole, and no additional reliable sources are provided. Consequently, the claim cannot be reliably judged true or false based on the given evidence."
+    }
+  },
+  {
+    "claim": "Roland Emmerich campaigns for the straight community.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": true,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE",
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "technology",
+      "pro_rationale": "The only provided evidence is a cached snippet from a FEVER dataset with a trust score of 0.5, which does not constitute reliable verification of the claim that Roland Emmerich campaigns for the straight community. No corroborating sources or detailed information are available, so the claim cannot be confirmed or refuted based on the given evidence.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a brief, incomplete snippet from a FEVER cache with a trust rating of 0.5, which does not substantiate the claim that Roland Emmerich campaigns for the straight community. No reliable source or detailed information is presented to verify or refute the statement.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 80.0,
+      "judge_rationale": "Both experts independently concluded that the only available evidence\u2014a single FEVER cache snippet with a low trust score\u2014does not provide reliable verification of the claim. Their reasoning is identical and mutually reinforcing, indicating no substantive source to confirm or refute the statement. Therefore, the claim remains unsupported by sufficient evidence."
+    }
+  },
+  {
+    "claim": "Speech recognition incorporates knowledge and research into multiple fields.",
+    "gold": "TRUE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE",
+      "TRUE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "science",
+      "pro_rationale": "The provided evidence is incomplete and truncated, offering no clear support or refutation of the claim that speech recognition incorporates knowledge and research from multiple fields. Without sufficient context or details, the claim cannot be reliably evaluated.",
+      "con_verdict": "TRUE",
+      "con_expert": "general",
+      "con_rationale": "The provided FEVER evidence snippet indicates that speech recognition incorporates knowledge and research into multiple fields, which aligns with the claim. While the evidence is brief and has moderate trust (0.5), it directly supports the statement, leading to a reasonable confidence level.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 80.0,
+      "judge_rationale": "The only cited evidence is a truncated FEVER snippet that does not provide concrete information about the interdisciplinary nature of speech recognition. Without clear, complete context, the claim cannot be reliably verified or refuted. Therefore, the expert who judged the evidence insufficient is better supported."
+    }
+  },
+  {
+    "claim": "Poldark airs on HBO.",
+    "gold": "FALSE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE",
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "technology",
+      "pro_rationale": "The only provided evidence is a single FEVER cache entry stating that Poldark airs on HBO, with a trust rating of 0.5, which is considered weak. No additional corroborating evidence is given, so the claim cannot be reliably verified.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a cached statement that 'Poldark airs on HBO' with a trust rating of 0.5, indicating moderate reliability. This single, low\u2011trust source is insufficient to conclusively verify the claim.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 60.0,
+      "judge_rationale": "Both experts base their conclusions on a single FEVER cache entry with a trust rating of 0.5. The TECHNOLOGY expert explicitly characterizes this rating as weak and therefore insufficient, providing a clearer justification for the insufficient-evidence verdict. The GENERAL expert describes the rating as moderate yet still deems the evidence insufficient, which is less precise. Hence, the TECHNOLOGY expert's reasoning is better supported by the evidence."
+    }
+  },
+  {
+    "claim": "Down with Love is only a book.",
+    "gold": "FALSE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The only provided evidence is a single FEVER cache entry stating that 'Down with Love is only a book' with a trust level of 0.5, which is moderate and does not constitute strong, corroborated support. No additional evidence is given to confirm or refute the claim, so the evidence is insufficient to determine the truth of the statement.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a single FEVER cache entry stating that 'Down with Love is only a book' with a trust level of 0.5, which is moderate and does not constitute strong, corroborated support. No additional evidence is given to confirm or refute the claim, so the evidence is insufficient to determine the truth of the statement.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 80.0,
+      "judge_rationale": "Both experts present identical verdicts (INSUFFICIENT_EVIDENCE) and identical reasoning, citing only a single FEVER cache entry with moderate trust (0.5). Since there is no difference in their arguments, neither expert provides a stronger justification than the other. The evidence remains insufficient to confirm or refute the claim, so the appropriate resolution aligns with the shared verdict."
+    }
+  },
+  {
+    "claim": "T2 Trainspotting is a 2017 British comedy drama book.",
+    "gold": "FALSE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE",
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "technology",
+      "pro_rationale": "The provided evidence is truncated and only indicates that T2 Trainspotting is a 2017 British comedy drama, but does not clearly confirm whether it is a book. The evidence is weak (trust 0.5) and does not substantiate the claim that it is a book, so there is insufficient evidence to determine the claim's truthfulness.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a truncated snippet stating \"T2 Trainspotting is a 2017 British comedy drama bo...\" which is ambiguous and has low trust (0.5). It does not clearly confirm whether T2 Trainspotting is a book, film, or other medium, so there is insufficient reliable evidence to verify the claim.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 65.0,
+      "judge_rationale": "The only evidence provided is a truncated snippet stating \"T2 Trainspotting is a 2017 British comedy drama bo...\" which does not clearly identify the medium (book, film, etc.). The trust level of the source is low (0.5) and the snippet is ambiguous, preventing a definitive determination of whether T2 Trainspotting is a book. Both experts correctly note the lack of sufficient evidence, and the TECHNOLOGY expert offers a more thorough justification, but the overall conclusion remains that the claim cannot be verified with the available information."
+    }
+  },
+  {
+    "claim": "Penguin Books sold movies through Woolworths and other high street stores.",
+    "gold": "FALSE",
+    "pred": "TRUE",
+    "correct": false,
+    "expert_verdicts": [
+      "TRUE"
+    ],
+    "debate": {
+      "pro_verdict": "TRUE",
+      "pro_expert": "general",
+      "pro_rationale": "The provided FEVER evidence snippet explicitly states that Penguin Books sold movies through Woolworths and other high street stores. This directly supports the claim, though the evidence is a single cached reference with moderate trust (0.5), so confidence is moderate.",
+      "con_verdict": "TRUE",
+      "con_expert": "general",
+      "con_rationale": "The provided FEVER evidence snippet explicitly states that Penguin Books sold movies through Woolworths and other high street stores. This directly supports the claim, though the evidence is a single cached reference with moderate trust (0.5), so confidence is moderate.",
+      "judge_verdict": "TRUE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "The FEVER evidence snippet directly states that Penguin Books sold movies through Woolworths and other high street stores, which matches the claim. The evidence is a single cached source with moderate trustworthiness, justifying a moderate confidence level."
+    }
+  },
+  {
+    "claim": "Excuse My French is the debut album of an artist.",
+    "gold": "TRUE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The sole evidence is a cached FEVER claim with a moderate trust rating (0.5) and does not constitute a reliable source to confirm that 'Excuse My French' is the debut album of any artist.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The sole evidence is a cached FEVER claim with a moderate trust rating (0.5) and does not constitute a reliable source to confirm that 'Excuse My French' is the debut album of any artist.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 80.0,
+      "judge_rationale": "The only source cited is a cached FEVER claim with a moderate trust rating (0.5). This does not meet the reliability standards required to confirm that 'Excuse My French' is the debut album of any artist. Both experts correctly identified the lack of sufficient, credible evidence, making the INSUFFICIENT_EVIDENCE verdict the most appropriate."
+    }
+  },
+  {
+    "claim": "Wales has a small region rich in coal deposits.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "TRUE",
+    "correct": false,
+    "expert_verdicts": [
+      "TRUE"
+    ],
+    "debate": {
+      "pro_verdict": "TRUE",
+      "pro_expert": "general",
+      "pro_rationale": "The provided evidence directly states that Wales has a small region rich in coal deposits. Although the evidence comes from a FEVER cache with a moderate trust level (0.5), it aligns with the claim and there is no contradictory information. Given the limited strength of the source, confidence is moderate.",
+      "con_verdict": "TRUE",
+      "con_expert": "general",
+      "con_rationale": "The provided evidence directly states that Wales has a small region rich in coal deposits. Although the evidence comes from a FEVER cache with a moderate trust level (0.5), it aligns with the claim and there is no contradictory information. Given the limited strength of the source, confidence is moderate.",
+      "judge_verdict": "TRUE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "Both experts rely on the same FEVER evidence, which explicitly states that Wales has a small region rich in coal deposits. The source is a recognized fact\u2011checking dataset with moderate reliability (trust level 0.5). No contradictory evidence is presented, and the claim aligns with known historical geography of Wales (e.g., the South Wales Coalfield). Therefore, the claim is supported, though confidence is limited by the moderate trust level of the source."
+    }
+  },
+  {
+    "claim": "Poseidon grossed less than $1 million at the worldwide box office.",
+    "gold": "FALSE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The only provided evidence is a cached statement with a trust rating of 0.5, which is not strong enough to confirm or refute the claim about Poseidon's worldwide box office gross. No additional reliable data is available to assess the accuracy of the claim.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a cached statement with a trust rating of 0.5, which is not strong enough to confirm or refute the claim about Poseidon's worldwide box office gross. No additional reliable data is available to assess the accuracy of the claim.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "Both experts rely on a single cached statement with a moderate trust rating (0.5) and no additional reliable sources. This evidence is insufficient to confirm or refute the claim about Poseidon's worldwide box office gross, making the INSUFFICIENT_EVIDENCE verdict the most appropriate."
+    }
+  },
+  {
+    "claim": "Baz Luhrmann's film Australia stars Nicole Kidman.",
+    "gold": "TRUE",
+    "pred": "TRUE",
+    "correct": true,
+    "expert_verdicts": [
+      "TRUE",
+      "TRUE"
+    ],
+    "debate": {
+      "pro_verdict": "TRUE",
+      "pro_expert": "science",
+      "pro_rationale": "The provided evidence explicitly states that Baz Luhrmann's film 'Australia' stars Nicole Kidman, supporting the claim. The source has a moderate trust level (0.5), leading to a reasonably high confidence in the truth of the statement.",
+      "con_verdict": "TRUE",
+      "con_expert": "general",
+      "con_rationale": "The provided evidence explicitly states that Baz Luhrmann's film 'Australia' stars Nicole Kidman. This aligns with widely known information about the 2008 film, confirming the claim.",
+      "judge_verdict": "TRUE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "Both experts agree the claim is true, and the evidence directly states that Baz Luhrmann's film *Australia* stars Nicole Kidman. However, the SCIENCE expert correctly accounts for the moderate trust level of the FEVER source, resulting in a more calibrated confidence level. The GENERAL expert's higher confidence (90%) is not justified by the source's trust rating, making the SCIENCE expert's assessment better supported."
+    }
+  },
+  {
+    "claim": "Michael Vick is only Armenian.",
+    "gold": "FALSE",
+    "pred": "FALSE",
+    "correct": true,
+    "expert_verdicts": [
+      "FALSE"
+    ],
+    "debate": {
+      "pro_verdict": "FALSE",
+      "pro_expert": "general",
+      "pro_rationale": "Michael Vick is a well-known American football quarterback of African-American descent, with no credible evidence indicating Armenian heritage. The only provided evidence merely repeats the claim without supporting it, and reliable biographical information contradicts the assertion.",
+      "con_verdict": "FALSE",
+      "con_expert": "general",
+      "con_rationale": "Michael Vick is a well-known American football quarterback of African-American descent, with no credible evidence indicating Armenian heritage. The only provided evidence merely repeats the claim without supporting it, and reliable biographical information contradicts the assertion.",
+      "judge_verdict": "FALSE",
+      "judge_confidence": 90.0,
+      "judge_rationale": "Both experts present identical reasoning: Michael Vick is an American football quarterback of African\u2011American descent, and there is no credible source indicating Armenian heritage. The provided FEVER evidence merely repeats the claim without supporting it, and reliable biographical records contradict the assertion. Therefore, the claim is false."
+    }
+  },
+  {
+    "claim": "Folklore includes proverbs.",
+    "gold": "TRUE",
+    "pred": "TRUE",
+    "correct": true,
+    "expert_verdicts": [
+      "TRUE"
+    ],
+    "debate": {
+      "pro_verdict": "TRUE",
+      "pro_expert": "general",
+      "pro_rationale": "The provided FEVER evidence explicitly states that folklore includes proverbs, supporting the claim. While the evidence trust level is moderate (0.5), the statement aligns with the standard definition of folklore, which encompasses traditional sayings such as proverbs.",
+      "con_verdict": "TRUE",
+      "con_expert": "general",
+      "con_rationale": "The provided FEVER evidence explicitly states that folklore includes proverbs, supporting the claim. While the evidence trust level is moderate (0.5), the statement aligns with the standard definition of folklore, which encompasses traditional sayings such as proverbs.",
+      "judge_verdict": "TRUE",
+      "judge_confidence": 85.0,
+      "judge_rationale": "Both experts cite identical FEVER evidence that explicitly states 'Folklore includes proverbs.' This direct statement aligns with standard definitions of folklore, providing strong support for the claim. The evidence is clear and unambiguous, justifying a high confidence in the TRUE verdict."
+    }
+  },
+  {
+    "claim": "First Motion Picture Unit produced zero training films.",
+    "gold": "FALSE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE",
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "technology",
+      "pro_rationale": "The provided evidence only includes a brief reference to the claim without any substantive information confirming or denying that the First Motion Picture Unit produced zero training films. No details are given about the unit's production output, making it impossible to verify the claim.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The provided evidence is an incomplete fragment ('First Motion Picture Unit produced zero training f') with a moderate trust level (0.5) and does not clearly confirm or deny the claim that the First Motion Picture Unit produced zero training films. Without a complete, reliable source, the claim cannot be verified.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "Both experts base their judgments on the same fragmentary evidence ('First Motion Picture Unit produced zero training f'), which lacks substantive detail about the unit's film production. Neither provides concrete data confirming or refuting the claim, making verification impossible. The consensus that the evidence is insufficient is well\u2011supported."
+    }
+  },
+  {
+    "claim": "Humphrey Bogart was ranked greatest male star of Classic American cinema.",
+    "gold": "TRUE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE",
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "science",
+      "pro_rationale": "The only provided evidence is a cached snippet stating that Humphrey Bogart was ranked greatest male star of Classic American cinema, with a trust rating of 0.5. This single, moderately reliable source is insufficient to definitively confirm the claim.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a cached reference with limited context ('Related: Humphrey Bogart was ranked greatest male star of C') and a moderate trust rating (0.5). It does not specify the source, criteria, or confirm that Bogart was ranked #1 among male stars of Classic American cinema. Without a clear, reliable source, the claim cannot be verified.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 45.0,
+      "judge_rationale": "Both experts base their conclusions on a single cached snippet with a moderate trust rating (0.5) that lacks source attribution, criteria, and context. While their reasoning is nearly identical, the Science expert assigns a higher confidence (40% vs 30%) and explicitly references the trust rating, indicating a slightly stronger justification for the insufficient evidence judgment. Therefore, the Science expert's verdict is marginally better supported."
+    }
+  },
+  {
+    "claim": "Angelsberg is in Canada.",
+    "gold": "FALSE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The only provided evidence is a cached FEVER entry stating 'Angelsberg is in Canada' with a trust rating of 0.5. This single, moderately trusted source is insufficient to conclusively verify the claim, and no additional corroborating information is available.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a cached FEVER entry stating 'Angelsberg is in Canada' with a trust rating of 0.5. This single, moderately trusted source is insufficient to conclusively verify the claim, and no additional corroborating information is available.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 55.0,
+      "judge_rationale": "Both experts provided identical assessments, citing only a single FEVER cache entry with a moderate trust rating (0.5). This lone source does not meet the standard for reliable verification, and no additional corroborating evidence is presented. Consequently, the claim cannot be confirmed or refuted with the available information."
+    }
+  },
+  {
+    "claim": "The White House Press Secretary is a celebrity.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": true,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The only provided evidence is a cached FEVER entry stating the claim is related, with a trust score of 0.5. This does not constitute reliable verification that the White House Press Secretary is a celebrity, nor does it refute the claim. Therefore, there is insufficient evidence to determine the truth of the statement.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a cached FEVER entry stating the claim is related, with a trust score of 0.5. This does not constitute reliable verification that the White House Press Secretary is a celebrity, nor does it refute the claim. Therefore, there is insufficient evidence to determine the truth of the statement.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 80.0,
+      "judge_rationale": "The only evidence provided is a cached FEVER entry indicating the claim is merely 'related' with a moderate trust score (0.5). This does not constitute reliable verification that the White House Press Secretary qualifies as a celebrity, nor does it refute the claim. Both experts correctly identified the lack of substantive evidence, and their identical conclusions reinforce that the claim cannot be adjudicated with the current information."
+    }
+  },
+  {
+    "claim": "Lost was on FOX.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": true,
+    "expert_verdicts": [
+      "TRUE"
+    ],
+    "debate": {
+      "pro_verdict": "TRUE",
+      "pro_expert": "general",
+      "pro_rationale": "The provided evidence explicitly states that Lost was on FOX, directly supporting the claim.",
+      "con_verdict": "TRUE",
+      "con_expert": "general",
+      "con_rationale": "The provided evidence explicitly states that Lost was on FOX, directly supporting the claim.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "Both experts rely on a single FEVER evidence entry that asserts the claim, but this source is not independently verified and contradicts well\u2011known facts (the TV series Lost aired on ABC, not FOX). The evidence lacks corroboration, making the experts' TRUE verdicts poorly supported."
+    }
+  },
+  {
+    "claim": "Robert Palmer (writer) has written for the New York Times.",
+    "gold": "TRUE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The provided evidence is a truncated snippet from a FEVER cache indicating the claim that Robert Palmer (writer) has written for the New York Times, but it does not include a verifiable source or full context confirming the claim. The trust level of the evidence is moderate (0.5), which is insufficient to definitively verify the statement.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The provided evidence is a truncated snippet from a FEVER cache indicating the claim that Robert Palmer (writer) has written for the New York Times, but it does not include a verifiable source or full context confirming the claim. The trust level of the evidence is moderate (0.5), which is insufficient to definitively verify the statement.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "Both experts present identical reasoning that the only available evidence is a truncated FEVER cache snippet lacking a verifiable source or full context. This limitation prevents confirmation that Robert Palmer (writer) has written for the New York Times. Since no additional corroborating evidence is provided, the claim cannot be verified nor refuted, making INSUFFICIENT_EVIDENCE the appropriate judgment."
+    }
+  },
+  {
+    "claim": "The Concert for Bangladesh is recognized as a highly successful and influential project.",
+    "gold": "TRUE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The provided evidence is a truncated fragment stating that the Concert for Bangladesh is recognized as a 'high', without specifying whether this refers to success, influence, or any other attribute. The evidence lacks sufficient detail and context to confirm the claim that the concert is recognized as a highly successful and influential project.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The provided evidence is a truncated fragment stating that the Concert for Bangladesh is recognized as a 'high', without specifying whether this refers to success, influence, or any other attribute. The evidence lacks sufficient detail and context to confirm the claim that the concert is recognized as a highly successful and influential project.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 80.0,
+      "judge_rationale": "Both experts present identical reasoning that the provided evidence is a truncated fragment lacking context about the concert's success or influence. Since the evidence does not substantiate the claim, the verdict of insufficient evidence is well\u2011supported."
+    }
+  },
+  {
+    "claim": "Men in Black II stars Tommy Lee Jones in the lead role.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "TRUE",
+    "correct": false,
+    "expert_verdicts": [
+      "TRUE",
+      "TRUE"
+    ],
+    "debate": {
+      "pro_verdict": "TRUE",
+      "pro_expert": "science",
+      "pro_rationale": "The provided evidence explicitly states that 'Men in Black II stars Tommy Lee Jones in the lead', directly supporting the claim. The evidence has a moderate trust level (0.5), leading to a reasonably high confidence in the truth of the statement.",
+      "con_verdict": "TRUE",
+      "con_expert": "general",
+      "con_rationale": "The provided evidence explicitly states that Men in Black II stars Tommy Lee Jones in the lead role. This aligns with known information about the film, where Tommy Lee Jones is one of the main protagonists alongside Will Smith. The evidence has a moderate trust level (0.5), supporting a confident but not absolute certainty.",
+      "judge_verdict": "TRUE",
+      "judge_confidence": 75.0,
+      "judge_rationale": "Both experts rely on the same FEVER evidence stating that 'Men in Black II stars Tommy Lee Jones in the lead role.' The evidence, while of moderate trust (0.5), directly supports the claim. Their reasoning is consistent and aligns with known information about the film, where Tommy Lee Jones is indeed a lead actor alongside Will Smith. Consequently, the claim is true, and the confidence reflects the moderate reliability of the source."
+    }
+  },
+  {
+    "claim": "Mani Ratnam is widely credited with altering the profile of Indian cuisine.",
+    "gold": "FALSE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The provided evidence is a truncated snippet with low trust (0.5) that does not clearly support the claim that Mani Ratnam altered the profile of Indian cuisine. No reliable sources confirming or refuting the claim are presented.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The provided evidence is a truncated snippet with low trust (0.5) that does not clearly support the claim that Mani Ratnam altered the profile of Indian cuisine. No reliable sources confirming or refuting the claim are presented.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "Both experts independently concluded that the available evidence\u2014a truncated, low\u2011trust snippet from a FEVER cache\u2014does not substantively support the claim that Mani Ratnam is widely credited with altering the profile of Indian cuisine. No reliable, verifiable sources are presented to confirm or refute the claim, making the evidence insufficient for a definitive true/false judgment."
+    }
+  },
+  {
+    "claim": "The Lincoln-Douglas debates happened in Freeport, Illinois.",
+    "gold": "TRUE",
+    "pred": "PARTIALLY_TRUE",
+    "correct": false,
+    "expert_verdicts": [
+      "PARTIALLY_TRUE",
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "PARTIALLY_TRUE",
+      "pro_expert": "technology",
+      "pro_rationale": "The provided evidence (trust level 0.5) states that the Lincoln-Douglas debates happened in Freeport, which aligns with historical fact that one of the seven debates took place there. However, the debates as a series occurred in multiple Illinois towns, not solely in Freeport, so the claim overgeneralizes the location.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a FEVER cache entry stating the Lincoln-Douglas debates happened in Freeport, with a trust rating of 0.5, which is considered weak. This single, low\u2011confidence source does not sufficiently establish whether the entire series of debates occurred there or only one of them, so the claim cannot be reliably verified or refuted based solely on the given evidence.",
+      "judge_verdict": "PARTIALLY_TRUE",
+      "judge_confidence": 75.0,
+      "judge_rationale": "Historical records confirm that one of the seven Lincoln-Douglas debates was held in Freeport, Illinois, but the series as a whole took place in multiple locations across the state. The provided FEVER evidence, despite its modest trust rating (0.5), correctly identifies the Freeport debate, supporting the partial truth of the claim while highlighting its overgeneralization. The evidence is sufficient to determine that the claim is not wholly true nor wholly false, making the partially true verdict the better-supported assessment."
+    }
+  },
+  {
+    "claim": "Anne Rice was born in 1997.",
+    "gold": "FALSE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The only provided evidence is a single FEVER cache entry stating Anne Rice was born in 1997, with a moderate trust level (0.5). This evidence is weak and not sufficient to conclusively verify the claim.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a single FEVER cache entry stating Anne Rice was born in 1997, with a moderate trust level (0.5). This evidence is weak and not sufficient to conclusively verify the claim.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "Both experts present identical reasoning: the sole piece of evidence is a single FEVER cache entry with moderate trust (0.5) asserting the claim, which is insufficient to substantiate the statement. Their assessments are therefore equally supported, and the appropriate conclusion is that the evidence does not meet the threshold for a definitive TRUE or FALSE determination."
+    }
+  },
+  {
+    "claim": "Idris Elba plays a role on House.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": true,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The only provided evidence is a FEVER cache entry stating the claim with a trust score of 0.5, which is weak and not corroborated by additional reliable sources. Therefore, there is insufficient evidence to determine whether Idris Elba actually played a role on the TV series House.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a FEVER cache entry stating the claim with a trust score of 0.5, which is weak and not corroborated by additional reliable sources. Therefore, there is insufficient evidence to determine whether Idris Elba actually played a role on the TV series House.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "Both experts present identical reasoning, citing only a single FEVER cache entry with a modest trust score (0.5) and no corroborating reliable sources. This limited evidence does not adequately confirm or refute the claim that Idris Elba appeared on \"House,\" making the claim unsupported by sufficient evidence. The consensus between the experts strengthens the assessment of insufficient evidence, justifying a moderate confidence level."
+    }
+  },
+  {
+    "claim": "Cheese in the Trap (TV series) only stars animals.",
+    "gold": "FALSE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE",
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "science",
+      "pro_rationale": "The only provided evidence is a cached statement asserting the claim, with a moderate trust level (0.5). This single, unverified source does not constitute strong evidence to confirm or refute the claim that the TV series 'Cheese in the Trap' only stars animals. Therefore, there is insufficient reliable evidence to determine the claim's truth.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a cached statement asserting the claim, without any supporting source or verification. No reliable evidence is presented to confirm or refute that 'Cheese in the Trap' only stars animals, so the claim cannot be evaluated based on the given information.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 65.0,
+      "judge_rationale": "Both experts correctly note that the only available source is an unverified cached statement with a moderate trust level (0.5). No independent, reliable documentation (e.g., cast lists, reputable reviews) is provided to confirm or refute the claim that the TV series 'Cheese in the Trap' only stars animals. Therefore, the claim cannot be evaluated with the current evidence. The consensus verdict of INSUFFICIENT_EVIDENCE is well\u2011supported, though the confidence should reflect the weak evidential basis."
+    }
+  },
+  {
+    "claim": "Winter's Tale is by an American.",
+    "gold": "TRUE",
+    "pred": "TRUE",
+    "correct": true,
+    "expert_verdicts": [
+      "TRUE"
+    ],
+    "debate": {
+      "pro_verdict": "TRUE",
+      "pro_expert": "general",
+      "pro_rationale": "The provided FEVER evidence directly states that \"Winter's Tale is by an American.\" Although the evidence has a moderate trust level (0.5), it directly supports the claim, leading to a verdict of true with moderate confidence.",
+      "con_verdict": "TRUE",
+      "con_expert": "general",
+      "con_rationale": "The provided FEVER evidence directly states that \"Winter's Tale is by an American.\" Although the evidence has a moderate trust level (0.5), it directly supports the claim, leading to a verdict of true with moderate confidence.",
+      "judge_verdict": "TRUE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "Both experts rely on the same FEVER evidence, which explicitly states that \"Winter's Tale is by an American.\" The evidence directly matches the claim, and despite a moderate trust level (0.5), it provides clear support. Consequently, the TRUE verdict with a confidence of 70 aligns with the evidence and reasoning."
+    }
+  },
+  {
+    "claim": "Danielle Cormack is an actress.",
+    "gold": "TRUE",
+    "pred": "TRUE",
+    "correct": true,
+    "expert_verdicts": [
+      "TRUE"
+    ],
+    "debate": {
+      "pro_verdict": "TRUE",
+      "pro_expert": "general",
+      "pro_rationale": "The provided FEVER evidence explicitly states that Danielle Cormack is an actress. Although the trust level of the evidence set is moderate (0.5), the claim is directly supported by the source.",
+      "con_verdict": "TRUE",
+      "con_expert": "general",
+      "con_rationale": "The provided FEVER evidence explicitly states that Danielle Cormack is an actress. Although the trust level of the evidence set is moderate (0.5), the claim is directly supported by the source.",
+      "judge_verdict": "TRUE",
+      "judge_confidence": 80.0,
+      "judge_rationale": "Both experts cite the same FEVER evidence set that explicitly states Danielle Cormack is an actress. The evidence directly supports the claim, and despite a moderate trust level (0.5), the consensus and clear wording justify a TRUE verdict with a confidence of 80."
+    }
+  },
+  {
+    "claim": "David Spade starred in Joe Dirt 2: Beautiful Loser.",
+    "gold": "TRUE",
+    "pred": "TRUE",
+    "correct": true,
+    "expert_verdicts": [
+      "TRUE",
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "TRUE",
+      "pro_expert": "science",
+      "pro_rationale": "The provided evidence directly states that David Spade starred in 'Joe Dirt 2: Beautiful Loser'. Although the trust level of the evidence is moderate (0.5), it directly supports the claim, leading to a verdict of TRUE with moderate confidence.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a FEVER cache entry with a trust score of 0.5, which is not strong enough to conclusively confirm the claim. No additional reliable sources are given to verify that David Spade starred in 'Joe Dirt 2: Beautiful Loser'.",
+      "judge_verdict": "TRUE",
+      "judge_confidence": 60.0,
+      "judge_rationale": "The only available evidence is a FEVER cache entry that explicitly states that David Spade starred in 'Joe Dirt 2: Beautiful Loser'. Although the trust score of the source is moderate (0.5) and no additional corroborating sources are provided, the statement directly supports the claim. In fact\u2011checking practice, a single source that directly affirms the claim can justify a TRUE verdict, albeit with limited confidence. Therefore, the SCIENCE expert's assessment aligns best with the evidence."
+    }
+  },
+  {
+    "claim": "Policies implemented by Margaret Thatcher came to be known as Thatcherism.",
+    "gold": "TRUE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The provided evidence is a fragment ('Policies implemented by Margaret Thatcher came to') that does not explicitly confirm that these policies are known as 'Thatcherism'. The incomplete nature and moderate trust level (0.5) make the evidence insufficient to verify the claim.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The provided evidence is a fragment ('Policies implemented by Margaret Thatcher came to') that does not explicitly confirm that these policies are known as 'Thatcherism'. The incomplete nature and moderate trust level (0.5) make the evidence insufficient to verify the claim.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "The only available evidence is an incomplete fragment ('Policies implemented by Margaret Thatcher came to') that does not explicitly state that these policies are known as 'Thatcherism'. Without a clear source confirming the terminology, the claim cannot be verified or refuted, making the evidence insufficient."
+    }
+  },
+  {
+    "claim": "Duff McKagan writes sometimes.",
+    "gold": "TRUE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The only evidence provided is a single FEVER cache entry stating 'Duff McKagan writes sometimes' with a trust score of 0.5, which is moderate and does not constitute strong, corroborated evidence. Therefore, there is insufficient reliable evidence to confirm or refute the claim.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only evidence provided is a single FEVER cache entry stating 'Duff McKagan writes sometimes' with a trust score of 0.5, which is moderate and does not constitute strong, corroborated evidence. Therefore, there is insufficient reliable evidence to confirm or refute the claim.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 48.0,
+      "judge_rationale": "Both experts presented identical assessments, concluding that a single FEVER cache entry with a moderate trust score (0.5) does not provide strong, corroborated evidence to confirm or refute the claim that Duff McKagan writes sometimes. Since the evidence is limited and unverified, the claim remains unsupported, making the INSUFFICIENT_EVIDENCE verdict the most appropriate."
+    }
+  },
+  {
+    "claim": "The Pelican Brief is based solely on a television series.",
+    "gold": "FALSE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The only provided evidence is a cached snippet stating 'The Pelican Brief is based solely on a television', which is incomplete, lacks context, and has a low trust rating (0.5). This evidence does not sufficiently confirm or refute the claim, and no additional reliable sources are given.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a cached snippet stating 'The Pelican Brief is based solely on a television', which is incomplete, lacks context, and has a low trust rating (0.5). This evidence does not sufficiently confirm or refute the claim, and no additional reliable sources are given.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 55.0,
+      "judge_rationale": "Both experts offered the same assessment, citing only a single low\u2011trust cached snippet that lacks context and does not substantiate the claim. Since no reliable, corroborating sources are provided, the claim cannot be confirmed or disproved, making the evidence insufficient."
+    }
+  },
+  {
+    "claim": "Fabian Nicieza created settings for comic books.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": true,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The only evidence provided is a single FEVER cache entry stating that Fabian Nicieza created settings for comic books, with a trust rating of 0.5. This single, moderately trusted source is insufficient to conclusively verify the claim.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only evidence provided is a single FEVER cache entry stating that Fabian Nicieza created settings for comic books, with a trust rating of 0.5. This single, moderately trusted source is insufficient to conclusively verify the claim.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "Both experts present identical reasoning: the claim rests on a single FEVER cache entry with a moderate trust rating (0.5). One source of moderate reliability is not enough to conclusively verify that Fabian Nicieza created settings for comic books. Therefore, the claim cannot be confirmed or refuted with the available evidence."
+    }
+  },
+  {
+    "claim": "Daag is a painting.",
+    "gold": "FALSE",
+    "pred": "TRUE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE",
+      "TRUE",
+      "TRUE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "medical",
+      "pro_rationale": "The only provided evidence is a cached FEVER entry stating 'Related: Daag is a painting' with a trust score of 0.5, which is low confidence. This single, low\u2011trust source does not sufficiently substantiate the claim, so the evidence is considered insufficient to determine truth.",
+      "con_verdict": "TRUE",
+      "con_expert": "technology",
+      "con_rationale": "The provided evidence explicitly states 'Daag is a painting.' This directly supports the claim. Although the source has a moderate trust level (0.5), the statement aligns with the claim, allowing a reasonable confidence that the claim is true.",
+      "judge_verdict": "TRUE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "The sole piece of evidence is a FEVER cache entry that explicitly states \"Daag is a painting.\" While the source has a moderate trust score (0.5) and is a single reference, the statement directly confirms the claim without ambiguity. In fact\u2011checking practice, a clear, direct assertion from a moderately trusted source is sufficient to support a TRUE verdict, albeit with moderate confidence. The medical expert's classification of the evidence as insufficient is overly cautious given the explicit nature of the statement."
+    }
+  },
+  {
+    "claim": "Phillip Glass has listened to eleven concertos.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": true,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The only provided evidence is a low-trust FEVER cache entry stating the claim, which does not constitute reliable verification. No additional credible sources confirm whether Phillip Glass has listened to eleven concertos.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a low-trust FEVER cache entry stating the claim, which does not constitute reliable verification. No additional credible sources confirm whether Phillip Glass has listened to eleven concertos.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 30.0,
+      "judge_rationale": "Both experts rely solely on a single low\u2011trust FEVER cache entry that merely repeats the claim without independent verification. No reputable sources or additional evidence are provided to confirm or refute the statement that Phillip Glass has listened to eleven concertos, making the evidence insufficient for a definitive true/false judgment."
+    }
+  },
+  {
+    "claim": "Bessie Smith was born breach on April 15, 1894.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": true,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The only provided evidence is a single FEVER cache entry with a trust rating of 0.5, which is moderate and contains a typographical error ('born breach'). This single, moderately trusted source is insufficient to conclusively verify the claim about Bessie Smith's birth date.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a single FEVER cache entry with a trust rating of 0.5, which is moderate and contains a typographical error ('born breach'). This single, moderately trusted source is insufficient to conclusively verify the claim about Bessie Smith's birth date.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 80.0,
+      "judge_rationale": "Both experts present identical reasoning and conclusions, citing only a single FEVER cache entry with a moderate trust rating (0.5) and a typographical error. This lone, moderately trusted source does not provide enough corroboration to confirm the claim about Bessie Smith's birth date, making the INSUFFICIENT_EVIDENCE verdict the most justified."
+    }
+  },
+  {
+    "claim": "In 1930, Albert S. Ruddy is born.",
+    "gold": "TRUE",
+    "pred": "TRUE",
+    "correct": true,
+    "expert_verdicts": [
+      "TRUE"
+    ],
+    "debate": {
+      "pro_verdict": "TRUE",
+      "pro_expert": "general",
+      "pro_rationale": "The provided FEVER evidence directly states that Albert S. Ruddy was born in 1930. Although the source has a moderate trust level (0.5), it directly supports the claim, leading to a reasonable confidence that the claim is true.",
+      "con_verdict": "TRUE",
+      "con_expert": "general",
+      "con_rationale": "The provided FEVER evidence directly states that Albert S. Ruddy was born in 1930. Although the source has a moderate trust level (0.5), it directly supports the claim, leading to a reasonable confidence that the claim is true.",
+      "judge_verdict": "TRUE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "The FEVER evidence explicitly states that Albert S. Ruddy was born in 1930. Although the source\u2019s trust level is moderate (0.5), the statement directly supports the claim, justifying a TRUE verdict with a confidence around 70%."
+    }
+  },
+  {
+    "claim": "Sidse Babett Knudsen was born on November 22nd, 1968.",
+    "gold": "TRUE",
+    "pred": "PARTIALLY_TRUE",
+    "correct": false,
+    "expert_verdicts": [
+      "PARTIALLY_TRUE"
+    ],
+    "debate": {
+      "pro_verdict": "PARTIALLY_TRUE",
+      "pro_expert": "general",
+      "pro_rationale": "The provided evidence indicates that Sidse Babett Knudsen was born on November 22nd, but the year is truncated to '19' and does not explicitly confirm 1968. Therefore, the day and month are supported, but the specific year is not verified, leading to a partially true assessment.",
+      "con_verdict": "PARTIALLY_TRUE",
+      "con_expert": "general",
+      "con_rationale": "The provided evidence indicates that Sidse Babett Knudsen was born on November 22nd, but the year is truncated to '19' and does not explicitly confirm 1968. Therefore, the day and month are supported, but the specific year is not verified, leading to a partially true assessment.",
+      "judge_verdict": "PARTIALLY_TRUE",
+      "judge_confidence": 60.0,
+      "judge_rationale": "The FEVER evidence confirms the day and month (November 22) but truncates the year to '19', leaving the specific year 1968 unverified. Therefore, the claim is only partially supported."
+    }
+  },
+  {
+    "claim": "The horse was domesticated on a broad scale by 3103 BC.",
+    "gold": "FALSE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The provided evidence only mentions that the horse was domesticated on a broad scale by \"310\" (with no clear indication of BC/AD) and does not specifically support the claim that this occurred by 3103\u202fBC. The evidence is incomplete and ambiguous, making it insufficient to verify the claim.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The provided evidence only mentions that the horse was domesticated on a broad scale by \"310\" (with no clear indication of BC/AD) and does not specifically support the claim that this occurred by 3103\u202fBC. The evidence is incomplete and ambiguous, making it insufficient to verify the claim.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 80.0,
+      "judge_rationale": "The only provided evidence mentions horse domestication on a broad scale by \"310\" without specifying BC/AD or the precise year 3103 BC. This ambiguity means the claim cannot be verified or refuted with the given information. Both experts correctly identified the lack of clear, supporting evidence, making the insufficient\u2011evidence verdict the most appropriate."
+    }
+  },
+  {
+    "claim": "The New Orleans Pelicans play in the Eastern Conference of the NBA.",
+    "gold": "FALSE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The only provided evidence is a low\u2011trust (0.5) FEVER cache entry stating the Pelicans play in the Eastern Conference, which is insufficient to reliably confirm or refute the claim.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a low\u2011trust (0.5) FEVER cache entry stating the Pelicans play in the Eastern Conference, which is insufficient to reliably confirm or refute the claim.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "Both experts rely on a single low\u2011trust (0.5) FEVER cache entry that incorrectly states the Pelicans are in the Eastern Conference. Because the source is weak and contradictory to well\u2011known facts (the Pelicans are in the Western Conference), the evidence does not reliably confirm or refute the claim. Hence, the experts' judgment of insufficient evidence is appropriate, and their reasoning is equally supported."
+    }
+  },
+  {
+    "claim": "Blue Jasmine has Sally Hawkins acting in it.",
+    "gold": "TRUE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The only provided evidence is a single FEVER cache entry stating the claim, with a moderate trust rating of 0.5. This single, moderately trusted source is not strong enough to conclusively verify the claim, so the evidence is considered insufficient.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a single FEVER cache entry stating the claim, with a moderate trust rating of 0.5. This single, moderately trusted source is not strong enough to conclusively verify the claim, so the evidence is considered insufficient.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "Both experts present identical reasoning: the only evidence is a single FEVER cache entry that merely repeats the claim with a moderate trust rating (0.5). This single, moderately trusted source does not meet the standard for verification, making the evidence insufficient to confirm or refute the claim. Consequently, the experts' verdicts are equally supported, and the appropriate overall judgment is that the evidence is insufficient."
+    }
+  },
+  {
+    "claim": "Annette Badland murdered Doomsday Dora in The Sparticle Mystery.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": true,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The only provided evidence is a cached snippet stating the claim, with a low trust rating (0.5). It does not constitute a reliable source confirming that Annette Badland murdered Doomsday Dora in The Sparticle Mystery, nor does it refute it. Therefore, there is insufficient evidence to determine the claim's truthfulness.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a cached snippet stating the claim, with a low trust rating (0.5). It does not constitute a reliable source confirming that Annette Badland murdered Doomsday Dora in The Sparticle Mystery, nor does it refute it. Therefore, there is insufficient evidence to determine the claim's truthfulness.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "Both experts present identical reasoning: the only source is a low\u2011trust cached snippet that merely repeats the claim without verification. No reliable primary or secondary source confirms or refutes the alleged murder, making the evidence inadequate to support a true or false determination. Therefore, the appropriate judgment is that there is insufficient evidence to assess the claim."
+    }
+  },
+  {
+    "claim": "Residents of Basildon work in Central London.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": true,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The only evidence provided is a cached FEVER entry stating the claim, with a trust score of 0.5. This single, moderately trusted source does not constitute strong or corroborated evidence to confirm that residents of Basildon work in Central London.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only evidence provided is a cached FEVER entry stating the claim, with a trust score of 0.5. This single, moderately trusted source does not constitute strong or corroborated evidence to confirm that residents of Basildon work in Central London.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "Both experts rely on a single FEVER cache entry with a moderate trust score (0.5). While the source suggests the claim, it is not corroborated by additional independent evidence, making the support weak. Consequently, the claim cannot be confirmed or refuted definitively, leading to an INSUFFICIENT_EVIDENCE verdict."
+    }
+  },
+  {
+    "claim": "Sora (Kingdom Hearts) and Donald Duck went on an adventure.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "TRUE",
+    "correct": false,
+    "expert_verdicts": [
+      "TRUE",
+      "TRUE"
+    ],
+    "debate": {
+      "pro_verdict": "TRUE",
+      "pro_expert": "history",
+      "pro_rationale": "The provided evidence snippet mentions that Sora (from Kingdom Hearts) and Donald Duck went on an adventure, which aligns with the well-known premise of the Kingdom Hearts series where Sora is accompanied by Donald Duck on his journeys. Although the evidence is limited and has a moderate trust level, it directly supports the claim.",
+      "con_verdict": "TRUE",
+      "con_expert": "general",
+      "con_rationale": "The provided evidence mentions that Sora (from Kingdom Hearts) and Donald Duck went on an adventure, which aligns with the known premise of the Kingdom Hearts series where Sora is accompanied by Donald Duck (and Goofy) on their journeys. Although the evidence source has a moderate trust level (0.5), it directly supports the claim.",
+      "judge_verdict": "TRUE",
+      "judge_confidence": 80.0,
+      "judge_rationale": "Both experts cite the same evidence snippet stating that Sora (from Kingdom Hearts) and Donald Duck went on an adventure. This aligns with the well\u2011known premise of the Kingdom Hearts series, where Sora is accompanied by Donald Duck (and Goofy) on his journeys. The evidence directly supports the claim, and the agreement between independent experts strengthens its reliability, justifying a higher confidence level."
+    }
+  },
+  {
+    "claim": "Ashton Kutcher was co-stars with Cameron Diaz.",
+    "gold": "TRUE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE",
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "science",
+      "pro_rationale": "The only provided evidence is a FEVER cache entry with a trust score of 0.5 stating that Ashton Kutcher co-starred with Cameron Diaz. This source is weak and does not include concrete details (e.g., specific film or role) to substantiate the claim. Without stronger, verifiable evidence, the claim cannot be confirmed or refuted.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a FEVER cache entry with a trust score of 0.5, which merely repeats the claim without independent verification. This source is not reliable enough to confirm or refute the claim that Ashton Kutcher co-starred with Cameron Diaz.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 90.0,
+      "judge_rationale": "Both experts base their conclusions on the same weak FEVER cache entry with a trust score of 0.5, and neither provides additional corroborating evidence. Their reasoning is identical, indicating no clear superiority of one over the other. Consequently, the claim lacks sufficient reliable evidence to be confirmed or refuted."
+    }
+  },
+  {
+    "claim": "Basildon is well connected to Americans.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": true,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The only provided evidence is a cached statement that repeats the claim without any supporting data or reliable source. This does not substantiate whether Basildon has significant connections to Americans, making the evidence insufficient to verify the claim.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a cached statement that repeats the claim without any supporting data or reliable source. This does not substantiate whether Basildon has significant connections to Americans, making the evidence insufficient to verify the claim.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 80.0,
+      "judge_rationale": "The only evidence presented is a cached statement that merely repeats the claim without any supporting data, source citation, or contextual information. This does not provide verifiable information to confirm or refute the claim that Basildon is well connected to Americans. Both experts correctly identified the lack of substantive evidence, making the INSUFFICIENT_EVIDENCE verdict the most appropriate."
+    }
+  },
+  {
+    "claim": "Middle-earth was created by British writer J. R. R. Tolkien.",
+    "gold": "TRUE",
+    "pred": "TRUE",
+    "correct": true,
+    "expert_verdicts": [
+      "TRUE"
+    ],
+    "debate": {
+      "pro_verdict": "TRUE",
+      "pro_expert": "general",
+      "pro_rationale": "The provided FEVER evidence explicitly states that Middle-earth was created by British writer J. R. R. Tolkien, directly supporting the claim.",
+      "con_verdict": "TRUE",
+      "con_expert": "general",
+      "con_rationale": "The provided FEVER evidence explicitly states that Middle-earth was created by British writer J. R. R. Tolkien, directly supporting the claim.",
+      "judge_verdict": "TRUE",
+      "judge_confidence": 90.0,
+      "judge_rationale": "The FEVER evidence explicitly states that Middle-earth was created by British writer J. R. R. Tolkien, directly confirming the claim. Both experts provide identical reasoning and confidence, indicating strong support for the truth of the statement."
+    }
+  },
+  {
+    "claim": "The maximum elevation in the Hindu Kush is at Tirichmir.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "TRUE",
+    "correct": false,
+    "expert_verdicts": [
+      "TRUE"
+    ],
+    "debate": {
+      "pro_verdict": "TRUE",
+      "pro_expert": "general",
+      "pro_rationale": "The provided evidence states that the maximum elevation in the Hindu Kush is at 'Tiri', which aligns with the claim that the highest point is Tirich Mir. Although the evidence is truncated and has a moderate trust level (0.5), it directly supports the claim, leading to a verdict of TRUE with moderate confidence.",
+      "con_verdict": "TRUE",
+      "con_expert": "general",
+      "con_rationale": "The provided evidence states that the maximum elevation in the Hindu Kush is at 'Tiri', which aligns with the claim that the highest point is Tirich Mir. Although the evidence is truncated and has a moderate trust level (0.5), it directly supports the claim, leading to a verdict of TRUE with moderate confidence.",
+      "judge_verdict": "TRUE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "Both experts cite the same piece of evidence that the maximum elevation in the Hindu Kush is at \"Tiri,\" which is a truncated reference to Tirich Mir, the known highest peak (7,708\u202fm) in the range. Although the evidence is incomplete and carries a moderate trust level, it aligns with established geographic knowledge, justifying a TRUE verdict with moderate confidence."
+    }
+  },
+  {
+    "claim": "Middle-earth is a real place.",
+    "gold": "FALSE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The only provided evidence is a low-trust FEVER cache entry stating 'Middle-earth is a real place' with a trust score of 0.5, which is insufficient to reliably support or refute the claim. No authoritative sources are given to confirm that Middle-earth is a real geographic location.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a low-trust FEVER cache entry stating 'Middle-earth is a real place' with a trust score of 0.5, which is insufficient to reliably support or refute the claim. No authoritative sources are given to confirm that Middle-earth is a real geographic location.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "Both experts present identical reasoning and rely solely on a low\u2011trust FEVER cache entry that merely repeats the claim without authoritative support. Their assessment that the evidence is insufficient is consistent and well\u2011justified, making either expert equally well\u2011supported. No additional high\u2011quality evidence is provided to confirm or refute the claim, so the appropriate judgment is INSUFFICIENT_EVIDENCE."
+    }
+  },
+  {
+    "claim": "Crystal Kay was incapable of covering the song Rhythm Nation.",
+    "gold": "FALSE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The provided evidence is a truncated, low-trust reference that merely mentions Crystal Kay was 'incapable of covering the song Rhy' without clear context, source verification, or details. This insufficiently supports or refutes the claim about her ability to cover 'Rhythm Nation.'",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The provided evidence is a truncated, low-trust reference that merely mentions Crystal Kay was 'incapable of covering the song Rhy' without clear context, source verification, or details. This insufficiently supports or refutes the claim about her ability to cover 'Rhythm Nation.'",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "Both experts present identical assessments based on the same low\u2011trust, truncated source that merely mentions Crystal Kay was 'incapable of covering the song Rhy' without context, verification, or details. The evidence does not substantiate or refute the claim about her ability to cover 'Rhythm Nation,' making the experts' conclusions equally unsupported. Therefore, the claim cannot be verified with the available information."
+    }
+  },
+  {
+    "claim": "Juventus F.C. has worn a red-and-tan away uniform since 1903.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": true,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The provided evidence only mentions that Juventus F.C. has worn a red-and-tan away uniform, without specifying the time frame. It does not confirm that this uniform has been used since 1903, so there is insufficient evidence to verify the claim.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The provided evidence only mentions that Juventus F.C. has worn a red-and-tan away uniform, without specifying the time frame. It does not confirm that this uniform has been used since 1903, so there is insufficient evidence to verify the claim.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "The only evidence provided confirms that Juventus F.C. has at some point worn a red-and-tan away uniform, but it gives no information about when this practice began. Without a source specifying the start year (1903) or a continuous timeline, the claim cannot be verified nor refuted. Both experts correctly identified the lack of temporal data, making the insufficient\u2011evidence verdict the most appropriate."
+    }
+  },
+  {
+    "claim": "Miranda Otto began her film acting career at age 18.",
+    "gold": "TRUE",
+    "pred": "FALSE",
+    "correct": false,
+    "expert_verdicts": [
+      "FALSE"
+    ],
+    "debate": {
+      "pro_verdict": "FALSE",
+      "pro_expert": "general",
+      "pro_rationale": "The only provided evidence states that Miranda Otto began her film acting career at age 1, which directly contradicts the claim that she started at age 18. Although the evidence has a moderate trust level (0.5), it is the sole source available, leading to a conclusion that the claim is false based on the given information.",
+      "con_verdict": "FALSE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence states that Miranda Otto began her film acting career at age 1, which directly contradicts the claim that she started at age 18. Although the evidence has a moderate trust level (0.5), it is the sole source available, leading to a conclusion that the claim is false based on the given information.",
+      "judge_verdict": "FALSE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "The sole piece of evidence states that Miranda Otto began her film acting career at age 1, which directly contradicts the claim that she started at age 18. No additional evidence is provided to support the claim, making the contradictory evidence the strongest basis for a false verdict."
+    }
+  },
+  {
+    "claim": "Carlos Santana is both American and Mexican.",
+    "gold": "TRUE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The only evidence provided is a cached claim stating that Carlos Santana is both American and Mexican, with a trust rating of 0.5. This is not an independent or authoritative source confirming his dual nationality, making the evidence weak and insufficient to verify the claim.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only evidence provided is a cached claim stating that Carlos Santana is both American and Mexican, with a trust rating of 0.5. This is not an independent or authoritative source confirming his dual nationality, making the evidence weak and insufficient to verify the claim.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 85.0,
+      "judge_rationale": "Both experts present identical reasoning: the only source is a low\u2011trust cached claim, which does not constitute independent verification of Santana's dual nationality. No authoritative biographical or legal documentation is provided, so the claim cannot be confirmed or refuted. The consensus and the lack of stronger evidence make the INSUFFICIENT_EVIDENCE verdict well\u2011supported."
+    }
+  },
+  {
+    "claim": "A monk practices atheistic asceticism.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": true,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The only provided evidence is a single cached statement with a low trust rating (0.5) and no supporting context or reliable source. There is no corroborating information to confirm that monks, as a general category, practice atheistic asceticism. Therefore, the claim cannot be verified with the given evidence.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a single cached statement with a low trust rating (0.5) and no supporting context or reliable source. There is no corroborating information to confirm that monks, as a general category, practice atheistic asceticism. Therefore, the claim cannot be verified with the given evidence.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "Both experts present identical reasoning and conclusions, citing only a single low\u2011trust cached statement with no corroborating sources. The evidence does not substantiate the claim, and there is no basis to favor one expert over the other. Therefore, the claim remains unverified."
+    }
+  },
+  {
+    "claim": "Jackpot had 1150 screens release in India on December 13, 2013.",
+    "gold": "TRUE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The only provided evidence is a cached snippet from a FEVER evidence set with a trust rating of 0.5, which merely mentions 'Jackpot had 1150 screens release in India on Decem' without full context or verification from a reliable source. This moderate\u2011trust, incomplete evidence is insufficient to conclusively confirm or refute the claim.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a cached snippet from a FEVER evidence set with a trust rating of 0.5, which merely mentions 'Jackpot had 1150 screens release in India on Decem' without full context or verification from a reliable source. This moderate\u2011trust, incomplete evidence is insufficient to conclusively confirm or refute the claim.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "Both experts rely on the same single FEVER cached snippet, which only partially mentions the claim and lacks full context or corroboration from a reliable source. The trust rating (0.5) indicates moderate reliability, but the evidence is incomplete and does not definitively confirm or refute the release details. Consequently, the claim cannot be verified or disproven with the available information."
+    }
+  },
+  {
+    "claim": "WGBH-TV is a non-commercial educational PBS member television station.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "TRUE",
+    "correct": false,
+    "expert_verdicts": [
+      "TRUE"
+    ],
+    "debate": {
+      "pro_verdict": "TRUE",
+      "pro_expert": "general",
+      "pro_rationale": "The provided FEVER evidence explicitly states that WGBH-TV is a non-commercial educational PBS member station. This aligns with widely known information about WGBH-TV, supporting the claim despite the moderate trust rating of the source.",
+      "con_verdict": "TRUE",
+      "con_expert": "general",
+      "con_rationale": "The provided FEVER evidence explicitly states that WGBH-TV is a non-commercial educational PBS member station. This aligns with widely known information about WGBH-TV, supporting the claim despite the moderate trust rating of the source.",
+      "judge_verdict": "TRUE",
+      "judge_confidence": 90.0,
+      "judge_rationale": "The FEVER evidence explicitly states that WGB1-TV is a non\u2011commercial educational PBS member station, which directly confirms the claim. The experts' reasoning correctly cites this source, and no contradictory evidence is presented. Therefore the claim is well supported."
+    }
+  },
+  {
+    "claim": "The Washington Wizards won a division title in 2017 against the Miami Heat.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": true,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE",
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "technology",
+      "pro_rationale": "The provided evidence is incomplete and does not confirm or refute the claim that the Washington Wizards won a division title in 2017 against the Miami Heat. It only mentions a truncated statement about the Wizards winning a division title in an unspecified year, with no details about 2017 or the Miami Heat.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The provided evidence is incomplete and does not confirm that the Washington Wizards won a division title in 2017, nor does it mention a matchup against the Miami Heat. Without clear supporting or contradictory information, there is insufficient evidence to assess the claim.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 90.0,
+      "judge_rationale": "The provided evidence only contains a truncated reference to the Wizards winning a division title in an unspecified year and lacks any mention of the 2017 season or a matchup against the Miami Heat. Therefore, there is not enough information to confirm or refute the claim."
+    }
+  },
+  {
+    "claim": "Soyuz is still in service as a set of satellites.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": true,
+    "expert_verdicts": [
+      "FALSE"
+    ],
+    "debate": {
+      "pro_verdict": "FALSE",
+      "pro_expert": "general",
+      "pro_rationale": "The provided evidence is a low\u2011trust cached statement that merely repeats the claim without supporting details. General knowledge indicates that 'Soyuz' refers to a series of Russian crewed spacecraft and launch vehicles, not an active set of satellites. Historical Soyuz\u2011named satellites (e.g., early scientific or communications satellites) have been retired, and no current satellite constellation is known to be called 'Soyuz.' Therefore, the claim is not supported and is likely false.",
+      "con_verdict": "FALSE",
+      "con_expert": "general",
+      "con_rationale": "The provided evidence is a low\u2011trust cached statement that merely repeats the claim without supporting details. General knowledge indicates that 'Soyuz' refers to a series of Russian crewed spacecraft and launch vehicles, not an active set of satellites. Historical Soyuz\u2011named satellites (e.g., early scientific or communications satellites) have been retired, and no current satellite constellation is known to be called 'Soyuz.' Therefore, the claim is not supported and is likely false.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 55.0,
+      "judge_rationale": "The only available evidence is a low\u2011trust cached statement that merely repeats the claim without verification. Neither expert provides verifiable sources; their reasoning relies on general knowledge that 'Soyuz' refers to crewed spacecraft and launch vehicles, not a current satellite constellation. Without reliable, up\u2011to\u2011date documentation confirming the existence or retirement of a Soyuz satellite set, the claim cannot be definitively judged true or false."
+    }
+  },
+  {
+    "claim": "Stanley Williams stayed in Cuba his whole life.",
+    "gold": "FALSE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The only provided evidence is a cached FEVER entry that merely repeats the claim without supporting details or external verification. No reliable source confirms that Stanley Williams lived his entire life in Cuba, making the evidence insufficient to determine the claim's truthfulness.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a cached FEVER entry that merely repeats the claim without supporting details or external verification. No reliable source confirms that Stanley Williams lived his entire life in Cuba, making the evidence insufficient to determine the claim's truthfulness.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 80.0,
+      "judge_rationale": "Both experts present identical reasoning: the only evidence is a cached FEVER entry that merely restates the claim without any external verification or reliable source. This lack of corroborating information means the claim cannot be confirmed or refuted, making the evidence insufficient. The consensus between the experts strengthens the assessment, justifying a relatively high confidence in the INSUFFICIENT_EVIDENCE verdict."
+    }
+  },
+  {
+    "claim": "Winter's Tale is a collaborative work by 300 authors.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": true,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The provided evidence only repeats the claim that 'Winter's Tale is a collaborative work by 300 authors' without offering any supporting or contradictory information. No source confirms or refutes the claim, so there is insufficient evidence to determine its truthfulness.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The provided evidence only repeats the claim that 'Winter's Tale is a collaborative work by 300 authors' without offering any supporting or contradictory information. No source confirms or refutes the claim, so there is insufficient evidence to determine its truthfulness.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 80.0,
+      "judge_rationale": "The only available evidence merely repeats the claim without providing an independent source or verification. Neither expert presents additional supporting or contradictory information, and both correctly conclude that the evidence is insufficient to confirm or refute the claim."
+    }
+  },
+  {
+    "claim": "Edgar Wright is a person who acts.",
+    "gold": "TRUE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The only provided evidence is a FEVER cache entry that repeats the claim that Edgar Wright is a person who acts, without any supporting information or sources confirming his acting activities. This does not constitute sufficient evidence to verify the claim.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a FEVER cache entry that repeats the claim that Edgar Wright is a person who acts, without any supporting information or sources confirming his acting activities. This does not constitute sufficient evidence to verify the claim.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 35.0,
+      "judge_rationale": "The only evidence provided is a FEVER cache entry that merely restates the claim without any independent verification or source confirming that Edgar Wright has acted. No additional documentation, filmography, or reputable references are presented to substantiate the claim, making the evidence insufficient to determine its truthfulness."
+    }
+  },
+  {
+    "claim": "The rate of endometrial cancer has declined everywhere.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": true,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE",
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "medical",
+      "pro_rationale": "The provided evidence is a truncated reference ('Related: The rate of endometrial cancer has declined everyw') with no substantive data or citation supporting the claim that endometrial cancer rates have declined everywhere. Without clear epidemiological data or comprehensive studies, the claim cannot be verified.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The provided evidence is an incomplete, truncated statement ('The rate of endometrial cancer has declined everyw') with a low trust rating (0.5) and does not supply sufficient data or sources to confirm whether endometrial cancer rates have declined globally. Without comprehensive epidemiological data covering multiple regions, the claim cannot be verified.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 85.0,
+      "judge_rationale": "Both experts correctly note that the only provided evidence is a truncated, incomplete statement lacking any epidemiological data or citations. Neither expert presents additional sources, and the claim that endometrial cancer rates have declined everywhere cannot be verified with the given information. The medical expert's reasoning is marginally more detailed, referencing the need for comprehensive studies, but both conclusions converge on insufficient evidence, making that the most appropriate verdict."
+    }
+  },
+  {
+    "claim": "Sim\u00f3n Bol\u00edvar is known as El Libre.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": true,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The only provided evidence is a low-trust (0.5) FEVER cache entry stating that Sim\u00f3n Bol\u00edvar is known as \"El Libre,\" which is not a reliable source. No strong or corroborating evidence is given to confirm the claim, and the trust level is insufficient to determine its truthfulness.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a low-trust (0.5) FEVER cache entry stating that Sim\u00f3n Bol\u00edvar is known as \"El Libre,\" which is not a reliable source. No strong or corroborating evidence is given to confirm the claim, and the trust level is insufficient to determine its truthfulness.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "Both experts present identical reasoning and rely solely on a low\u2011trust FEVER cache entry, which does not constitute reliable corroboration. No additional credible sources are provided to confirm or refute the claim, making the evidence insufficient to reach a definitive TRUE or FALSE judgment."
+    }
+  },
+  {
+    "claim": "Kelly Preston was involved with accounting.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": true,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "INSUFFICIENT_EVIDENCE",
+      "pro_expert": "general",
+      "pro_rationale": "The only provided evidence is a FEVER cache entry stating the claim, with a trust level of 0.5. This source does not constitute reliable verification of Kelly Preston's involvement with accounting, and no additional corroborating information is given. Therefore, there is insufficient evidence to determine the truth of the claim.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a FEVER cache entry stating the claim, with a trust level of 0.5. This source does not constitute reliable verification of Kelly Preston's involvement with accounting, and no additional corroborating information is given. Therefore, there is insufficient evidence to determine the truth of the claim.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 35.0,
+      "judge_rationale": "The only source provided is a FEVER cache entry that merely repeats the claim with a low trust level (0.5). No independent, reliable documentation or corroborating information is presented to verify Kelly Preston's involvement with accounting. Consequently, the evidence is inadequate to confirm or refute the claim."
+    }
+  }
+]

@@ -1,0 +1,346 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --bg-primary: #0b0f0c;
+  --bg-secondary: #111714;
+  --card: #151a17;
+
+  --primary: #00ff94;
+  --primary-soft: #1affa3;
+  --primary-glow: rgba(0, 255, 148, 0.25);
+  --accent: #a3ffcc;
+
+  --text-main: #e8fff4;
+  --text-secondary: #9fb3a8;
+  --text-muted: #6b7280;
+
+  --border: rgba(255, 255, 255, 0.08);
+
+  --true: #00ff94;
+  --false: #ff4d4f;
+  --misleading: #ffd166;
+  --unknown: #6b7280;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: var(--bg-primary);
+  color: var(--text-main);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.app-bg {
+  position: relative;
+  overflow-x: hidden;
+}
+
+.blob {
+  pointer-events: none;
+  position: fixed;
+  z-index: 0;
+  border-radius: 9999px;
+  filter: blur(72px);
+  opacity: 0.24;
+  animation: blobFloat 12s ease-in-out infinite;
+}
+
+.blob-a {
+  width: 360px;
+  height: 360px;
+  top: -110px;
+  left: -80px;
+  background: radial-gradient(circle, var(--primary) 0%, rgba(0, 255, 148, 0) 70%);
+}
+
+.blob-b {
+  width: 420px;
+  height: 420px;
+  right: -160px;
+  bottom: -180px;
+  background: radial-gradient(circle, var(--accent) 0%, rgba(163, 255, 204, 0) 70%);
+  animation-delay: -3s;
+}
+
+.glass-panel {
+  position: relative;
+  z-index: 1;
+  border: 1px solid color-mix(in oklab, var(--accent) 14%, transparent);
+  background: linear-gradient(160deg, color-mix(in oklab, var(--bg-secondary) 88%, black), color-mix(in oklab, var(--bg-secondary) 68%, transparent));
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.04),
+    0 16px 46px rgba(0, 0, 0, 0.45),
+    0 0 0 1px rgba(255, 255, 255, 0.02);
+  border-radius: 22px;
+  backdrop-filter: blur(14px);
+}
+
+.typing-caret {
+  display: inline-block;
+  margin-left: 3px;
+  color: var(--primary);
+  animation: blink 0.9s step-end infinite;
+}
+
+.pulse-tile {
+  border-radius: 14px;
+  border: 1px solid color-mix(in oklab, var(--accent) 15%, transparent);
+  background: rgba(255, 255, 255, 0.02);
+  padding: 10px;
+}
+
+.pulse-tile p {
+  margin: 0;
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+.pulse-tile strong {
+  margin-top: 8px;
+  display: block;
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--text-main);
+}
+
+.command-shell {
+  border: 1px solid color-mix(in oklab, var(--accent) 20%, transparent);
+  background: rgba(8, 13, 11, 0.6);
+  border-radius: 18px;
+  padding: 14px;
+}
+
+.command-input {
+  width: 100%;
+  border: 1px solid color-mix(in oklab, var(--accent) 18%, transparent);
+  background: rgba(255, 255, 255, 0.02);
+  color: var(--text-main);
+  border-radius: 14px;
+  padding: 12px 14px;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  transition: border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+}
+
+.command-input:focus {
+  outline: none;
+  border-color: color-mix(in oklab, var(--primary) 58%, transparent);
+  box-shadow: 0 0 0 3px color-mix(in oklab, var(--primary) 12%, transparent), 0 0 22px color-mix(in oklab, var(--primary) 18%, transparent);
+  transform: translateY(-1px);
+}
+
+.command-input::placeholder {
+  color: var(--text-secondary);
+}
+
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 9999px;
+  border: 1px solid color-mix(in oklab, var(--accent) 20%, transparent);
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--accent);
+  padding: 8px 12px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 170ms ease;
+}
+
+.icon-btn:hover {
+  border-color: color-mix(in oklab, var(--primary) 46%, transparent);
+  background: color-mix(in oklab, var(--primary) 12%, transparent);
+}
+
+.icon-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.icon-btn-live {
+  border-color: color-mix(in oklab, var(--primary) 70%, transparent);
+  box-shadow: 0 0 20px var(--primary-glow);
+}
+
+.neon-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  border-radius: 9999px;
+  background: linear-gradient(120deg, var(--primary), var(--accent));
+  color: #073423;
+  padding: 10px 16px;
+  font-size: 0.86rem;
+  font-weight: 800;
+  transition: all 180ms ease;
+}
+
+.neon-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.prompt-chip {
+  border: 1px solid color-mix(in oklab, var(--accent) 20%, transparent);
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--text-secondary);
+  padding: 7px 12px;
+  font-size: 0.74rem;
+  line-height: 1;
+}
+
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 9999px;
+  border: 1px solid color-mix(in oklab, var(--accent) 20%, transparent);
+  padding: 5px 10px;
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-secondary);
+}
+
+.stream-step {
+  border: 1px solid color-mix(in oklab, var(--accent) 14%, transparent);
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 14px;
+  padding: 14px;
+}
+
+.stream-step-active {
+  border-color: color-mix(in oklab, var(--primary) 55%, transparent);
+  box-shadow: 0 0 24px color-mix(in oklab, var(--primary) 22%, transparent);
+}
+
+.stream-step-done {
+  border-color: color-mix(in oklab, var(--accent) 40%, transparent);
+}
+
+.result-tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  border: 1px solid transparent;
+  padding: 7px 12px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+}
+
+.verdict-true {
+  border-color: color-mix(in oklab, var(--true) 40%, transparent);
+  background: color-mix(in oklab, var(--true) 15%, transparent);
+  color: var(--accent);
+}
+
+.verdict-false {
+  border-color: color-mix(in oklab, var(--false) 42%, transparent);
+  background: color-mix(in oklab, var(--false) 14%, transparent);
+  color: var(--false);
+}
+
+.verdict-misleading {
+  border-color: color-mix(in oklab, var(--misleading) 45%, transparent);
+  background: color-mix(in oklab, var(--misleading) 13%, transparent);
+  color: var(--misleading);
+}
+
+.verdict-neutral {
+  border-color: color-mix(in oklab, var(--unknown) 40%, transparent);
+  background: color-mix(in oklab, var(--unknown) 14%, transparent);
+  color: color-mix(in oklab, var(--text-main) 80%, var(--unknown));
+}
+
+.source-card {
+  display: block;
+  border-radius: 14px;
+  border: 1px solid color-mix(in oklab, var(--accent) 16%, transparent);
+  background: rgba(255, 255, 255, 0.02);
+  padding: 12px;
+  text-decoration: none;
+  transition: all 170ms ease;
+}
+
+.source-card:hover {
+  transform: translateY(-2px);
+  border-color: color-mix(in oklab, var(--primary) 40%, transparent);
+}
+
+.summary-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  border-radius: 12px;
+  border: 1px solid color-mix(in oklab, var(--accent) 12%, transparent);
+  background: rgba(255, 255, 255, 0.02);
+  padding: 10px;
+}
+
+.skeleton-card {
+  height: 160px;
+  border-radius: 16px;
+  border: 1px solid color-mix(in oklab, var(--accent) 12%, transparent);
+  background: linear-gradient(90deg, rgba(20, 30, 25, 0.95), rgba(33, 47, 40, 0.95), rgba(20, 30, 25, 0.95));
+  background-size: 220% 100%;
+  animation: shimmer 1.3s linear infinite;
+}
+
+@keyframes shimmer {
+  from {
+    background-position: 200% 0;
+  }
+  to {
+    background-position: -20% 0;
+  }
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+@keyframes blobFloat {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-14px);
+  }
+}
+
+@media (max-width: 768px) {
+  .blob-a,
+  .blob-b {
+    opacity: 0.18;
+  }
+
+  .pulse-tile strong {
+    font-size: 1.1rem;
+  }
+}

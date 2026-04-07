@@ -1,0 +1,251 @@
+[
+  {
+    "claim": "Tilda Swinton is a vegan.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": true,
+    "confidence": 0.0,
+    "routed_experts": [
+      "general"
+    ],
+    "expert_count": 1,
+    "has_debate": false
+  },
+  {
+    "claim": "There is a capital called Mogadishu.",
+    "gold": "TRUE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "confidence": 90.0,
+    "routed_experts": [
+      "general"
+    ],
+    "expert_count": 1,
+    "has_debate": false
+  },
+  {
+    "claim": "Andrew Kevin Walker is only Chinese.",
+    "gold": "FALSE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "confidence": 20.0,
+    "routed_experts": [
+      "general"
+    ],
+    "expert_count": 1,
+    "has_debate": false
+  },
+  {
+    "claim": "The Cretaceous ended.",
+    "gold": "TRUE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "confidence": 0.0,
+    "routed_experts": [
+      "general"
+    ],
+    "expert_count": 1,
+    "has_debate": false
+  },
+  {
+    "claim": "CBS is the network that aired The Millers.",
+    "gold": "TRUE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "confidence": 13.34,
+    "routed_experts": [
+      "technology",
+      "general"
+    ],
+    "expert_count": 2,
+    "has_debate": false
+  },
+  {
+    "claim": "Sim\u00f3n Bol\u00edvar is only known as Sim\u00f3n Bol\u00edvar.",
+    "gold": "FALSE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "confidence": 0.0,
+    "routed_experts": [
+      "general"
+    ],
+    "expert_count": 1,
+    "has_debate": false
+  },
+  {
+    "claim": "Colin Kaepernick became a starter during the 49ers 63rd season in the Republican Party.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": true,
+    "confidence": 10.0,
+    "routed_experts": [
+      "science",
+      "general"
+    ],
+    "expert_count": 2,
+    "has_debate": false
+  },
+  {
+    "claim": "Hot Right Now is mistakenly attributed to DJ Fresh.",
+    "gold": "FALSE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "confidence": 80.0,
+    "routed_experts": [
+      "general"
+    ],
+    "expert_count": 1,
+    "has_debate": false
+  },
+  {
+    "claim": "Marcus Bentley is a broadcaster.",
+    "gold": "TRUE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "confidence": 0.0,
+    "routed_experts": [
+      "general"
+    ],
+    "expert_count": 1,
+    "has_debate": false
+  },
+  {
+    "claim": "Jennifer Lopez made a single.",
+    "gold": "TRUE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "confidence": 20.0,
+    "routed_experts": [
+      "general"
+    ],
+    "expert_count": 1,
+    "has_debate": false
+  },
+  {
+    "claim": "Vedam was written and directed by Christopher Nolan.",
+    "gold": "FALSE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "confidence": 0.0,
+    "routed_experts": [
+      "general"
+    ],
+    "expert_count": 1,
+    "has_debate": false
+  },
+  {
+    "claim": "Starrcade was an annual professional wrestling event that began in 1988.",
+    "gold": "FALSE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "confidence": 6.67,
+    "routed_experts": [
+      "science",
+      "history",
+      "general"
+    ],
+    "expert_count": 3,
+    "has_debate": false
+  },
+  {
+    "claim": "Steve Wozniak was born after the Apple II came out.",
+    "gold": "FALSE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "confidence": 0.0,
+    "routed_experts": [
+      "technology",
+      "general"
+    ],
+    "expert_count": 2,
+    "has_debate": false
+  },
+  {
+    "claim": "John Dolmayan was born on July 15, 1873.",
+    "gold": "FALSE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "confidence": 20.0,
+    "routed_experts": [
+      "general"
+    ],
+    "expert_count": 1,
+    "has_debate": false
+  },
+  {
+    "claim": "Despicable Me 2 was directed by a lake.",
+    "gold": "FALSE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "confidence": 20.0,
+    "routed_experts": [
+      "general"
+    ],
+    "expert_count": 1,
+    "has_debate": false
+  },
+  {
+    "claim": "Sikkim is a part of the World Bank.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": true,
+    "confidence": 10.0,
+    "routed_experts": [
+      "economics",
+      "general"
+    ],
+    "expert_count": 2,
+    "has_debate": false
+  },
+  {
+    "claim": "Christa McAuliffe taught social studies at Concord High School.",
+    "gold": "TRUE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "confidence": 90.0,
+    "routed_experts": [
+      "general"
+    ],
+    "expert_count": 1,
+    "has_debate": false
+  },
+  {
+    "claim": "Ron Weasley is a President.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": true,
+    "confidence": 47.5,
+    "routed_experts": [
+      "history",
+      "general"
+    ],
+    "expert_count": 2,
+    "has_debate": false
+  },
+  {
+    "claim": "Sheryl Lee has yet to appear in a film as of 2016.",
+    "gold": "FALSE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "confidence": 10.0,
+    "routed_experts": [
+      "technology",
+      "general"
+    ],
+    "expert_count": 2,
+    "has_debate": false
+  },
+  {
+    "claim": "The Road to El Dorado stars Tim Allen.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": true,
+    "confidence": 20.0,
+    "routed_experts": [
+      "science",
+      "general"
+    ],
+    "expert_count": 2,
+    "has_debate": false
+  }
+]

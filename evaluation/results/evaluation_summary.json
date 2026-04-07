@@ -1,0 +1,385 @@
+{
+  "test_set_size": 20,
+  "variants": {
+    "fast_baseline": {
+      "accuracy": 0.95,
+      "macro_f1": 0.7126,
+      "disagreement_rate": null
+    },
+    "moe_only": {
+      "accuracy": 0.25,
+      "macro_f1": 0.1,
+      "disagreement_rate": 0.0
+    },
+    "verify_only": {
+      "accuracy": 0.65,
+      "macro_f1": 0.3824,
+      "disagreement_rate": 0.0
+    },
+    "judge_only": {
+      "accuracy": 0.25,
+      "macro_f1": 0.1,
+      "disagreement_rate": 1.0
+    },
+    "full_pipeline": {
+      "accuracy": 0.65,
+      "macro_f1": 0.3824,
+      "disagreement_rate": 0.0
+    }
+  },
+  "full_results": {
+    "fast_baseline": {
+      "mode": "Fast Baseline (FEVER Lookup)",
+      "total": 20,
+      "correct": 19,
+      "accuracy": 0.95,
+      "confusion_matrix": {
+        "TRUE": {
+          "TRUE": 6,
+          "FALSE": 0,
+          "INSUFFICIENT_EVIDENCE": 0,
+          "PARTIALLY_TRUE": 0
+        },
+        "FALSE": {
+          "TRUE": 0,
+          "FALSE": 8,
+          "INSUFFICIENT_EVIDENCE": 1,
+          "PARTIALLY_TRUE": 0
+        },
+        "INSUFFICIENT_EVIDENCE": {
+          "TRUE": 0,
+          "FALSE": 0,
+          "INSUFFICIENT_EVIDENCE": 5,
+          "PARTIALLY_TRUE": 0
+        },
+        "PARTIALLY_TRUE": {
+          "TRUE": 0,
+          "FALSE": 0,
+          "INSUFFICIENT_EVIDENCE": 0,
+          "PARTIALLY_TRUE": 0
+        }
+      },
+      "metrics": {
+        "per_label": {
+          "TRUE": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 6,
+            "fp": 0,
+            "fn": 0
+          },
+          "FALSE": {
+            "precision": 1.0,
+            "recall": 0.8889,
+            "f1": 0.9412,
+            "tp": 8,
+            "fp": 0,
+            "fn": 1
+          },
+          "INSUFFICIENT_EVIDENCE": {
+            "precision": 0.8333,
+            "recall": 1.0,
+            "f1": 0.9091,
+            "tp": 5,
+            "fp": 1,
+            "fn": 0
+          },
+          "PARTIALLY_TRUE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        "macro_f1": 0.7126
+      }
+    },
+    "moe_only": {
+      "mode": "MOE-Only",
+      "total": 20,
+      "correct": 5,
+      "accuracy": 0.25,
+      "confusion_matrix": {
+        "TRUE": {
+          "TRUE": 0,
+          "FALSE": 0,
+          "INSUFFICIENT_EVIDENCE": 6,
+          "PARTIALLY_TRUE": 0
+        },
+        "FALSE": {
+          "TRUE": 0,
+          "FALSE": 0,
+          "INSUFFICIENT_EVIDENCE": 9,
+          "PARTIALLY_TRUE": 0
+        },
+        "INSUFFICIENT_EVIDENCE": {
+          "TRUE": 0,
+          "FALSE": 0,
+          "INSUFFICIENT_EVIDENCE": 5,
+          "PARTIALLY_TRUE": 0
+        },
+        "PARTIALLY_TRUE": {
+          "TRUE": 0,
+          "FALSE": 0,
+          "INSUFFICIENT_EVIDENCE": 0,
+          "PARTIALLY_TRUE": 0
+        }
+      },
+      "metrics": {
+        "per_label": {
+          "TRUE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 6
+          },
+          "FALSE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 9
+          },
+          "INSUFFICIENT_EVIDENCE": {
+            "precision": 0.25,
+            "recall": 1.0,
+            "f1": 0.4,
+            "tp": 5,
+            "fp": 15,
+            "fn": 0
+          },
+          "PARTIALLY_TRUE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        "macro_f1": 0.1
+      },
+      "disagreement_count": 0,
+      "disagreement_rate": 0.0
+    },
+    "verify_only": {
+      "mode": "Verify-Only",
+      "total": 20,
+      "correct": 13,
+      "accuracy": 0.65,
+      "confusion_matrix": {
+        "TRUE": {
+          "TRUE": 0,
+          "FALSE": 0,
+          "INSUFFICIENT_EVIDENCE": 6,
+          "PARTIALLY_TRUE": 0
+        },
+        "FALSE": {
+          "TRUE": 0,
+          "FALSE": 8,
+          "INSUFFICIENT_EVIDENCE": 1,
+          "PARTIALLY_TRUE": 0
+        },
+        "INSUFFICIENT_EVIDENCE": {
+          "TRUE": 0,
+          "FALSE": 0,
+          "INSUFFICIENT_EVIDENCE": 5,
+          "PARTIALLY_TRUE": 0
+        },
+        "PARTIALLY_TRUE": {
+          "TRUE": 0,
+          "FALSE": 0,
+          "INSUFFICIENT_EVIDENCE": 0,
+          "PARTIALLY_TRUE": 0
+        }
+      },
+      "metrics": {
+        "per_label": {
+          "TRUE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 6
+          },
+          "FALSE": {
+            "precision": 1.0,
+            "recall": 0.8889,
+            "f1": 0.9412,
+            "tp": 8,
+            "fp": 0,
+            "fn": 1
+          },
+          "INSUFFICIENT_EVIDENCE": {
+            "precision": 0.4167,
+            "recall": 1.0,
+            "f1": 0.5882,
+            "tp": 5,
+            "fp": 7,
+            "fn": 0
+          },
+          "PARTIALLY_TRUE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        "macro_f1": 0.3824
+      },
+      "disagreement_count": 0,
+      "disagreement_rate": 0.0
+    },
+    "judge_only": {
+      "mode": "Judge-Only",
+      "total": 20,
+      "correct": 5,
+      "accuracy": 0.25,
+      "confusion_matrix": {
+        "TRUE": {
+          "TRUE": 0,
+          "FALSE": 0,
+          "INSUFFICIENT_EVIDENCE": 6,
+          "PARTIALLY_TRUE": 0
+        },
+        "FALSE": {
+          "TRUE": 0,
+          "FALSE": 0,
+          "INSUFFICIENT_EVIDENCE": 9,
+          "PARTIALLY_TRUE": 0
+        },
+        "INSUFFICIENT_EVIDENCE": {
+          "TRUE": 0,
+          "FALSE": 0,
+          "INSUFFICIENT_EVIDENCE": 5,
+          "PARTIALLY_TRUE": 0
+        },
+        "PARTIALLY_TRUE": {
+          "TRUE": 0,
+          "FALSE": 0,
+          "INSUFFICIENT_EVIDENCE": 0,
+          "PARTIALLY_TRUE": 0
+        }
+      },
+      "metrics": {
+        "per_label": {
+          "TRUE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 6
+          },
+          "FALSE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 9
+          },
+          "INSUFFICIENT_EVIDENCE": {
+            "precision": 0.25,
+            "recall": 1.0,
+            "f1": 0.4,
+            "tp": 5,
+            "fp": 15,
+            "fn": 0
+          },
+          "PARTIALLY_TRUE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        "macro_f1": 0.1
+      },
+      "disagreement_count": 20,
+      "disagreement_rate": 1.0
+    },
+    "full_pipeline": {
+      "mode": "Full Pipeline",
+      "total": 20,
+      "correct": 13,
+      "accuracy": 0.65,
+      "confusion_matrix": {
+        "TRUE": {
+          "TRUE": 0,
+          "FALSE": 0,
+          "INSUFFICIENT_EVIDENCE": 6,
+          "PARTIALLY_TRUE": 0
+        },
+        "FALSE": {
+          "TRUE": 0,
+          "FALSE": 8,
+          "INSUFFICIENT_EVIDENCE": 1,
+          "PARTIALLY_TRUE": 0
+        },
+        "INSUFFICIENT_EVIDENCE": {
+          "TRUE": 0,
+          "FALSE": 0,
+          "INSUFFICIENT_EVIDENCE": 5,
+          "PARTIALLY_TRUE": 0
+        },
+        "PARTIALLY_TRUE": {
+          "TRUE": 0,
+          "FALSE": 0,
+          "INSUFFICIENT_EVIDENCE": 0,
+          "PARTIALLY_TRUE": 0
+        }
+      },
+      "metrics": {
+        "per_label": {
+          "TRUE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 6
+          },
+          "FALSE": {
+            "precision": 1.0,
+            "recall": 0.8889,
+            "f1": 0.9412,
+            "tp": 8,
+            "fp": 0,
+            "fn": 1
+          },
+          "INSUFFICIENT_EVIDENCE": {
+            "precision": 0.4167,
+            "recall": 1.0,
+            "f1": 0.5882,
+            "tp": 5,
+            "fp": 7,
+            "fn": 0
+          },
+          "PARTIALLY_TRUE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        "macro_f1": 0.3824
+      },
+      "disagreement_count": 0,
+      "disagreement_rate": 0.0
+    }
+  }
+}

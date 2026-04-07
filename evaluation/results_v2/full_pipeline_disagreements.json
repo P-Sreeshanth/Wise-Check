@@ -1,0 +1,215 @@
+[
+  {
+    "claim": "Colin Kaepernick became a starter during the 49ers 63rd season in the Republican Party.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "PARTIALLY_TRUE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE",
+      "PARTIALLY_TRUE"
+    ],
+    "debate": {
+      "pro_verdict": "PARTIALLY_TRUE",
+      "pro_expert": "general",
+      "pro_rationale": "The provided evidence only confirms that Colin Kaepernick became a starter for the San Francisco 49ers, but it does not address the claim that this occurred during the team's 63rd season or that it was \"in the Republican Party,\" which are unrelated and unsupported. Therefore, only the starter claim is supported, while the rest lacks evidence.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "science",
+      "con_rationale": "The provided evidence only indicates that Colin Kaepernick became a starter for the 49ers, without any information about the team's 63rd season or any connection to the Republican Party. Therefore, there is insufficient evidence to assess the full claim.",
+      "judge_verdict": "PARTIALLY_TRUE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "The evidence confirms that Colin Kaepernick became a starter for the San Francisco 49ers, supporting that portion of the claim. However, there is no evidence regarding whether this occurred during the team's 63rd season or any connection to the Republican Party. Therefore, only part of the claim is substantiated, making the PARTIALLY_TRUE verdict more appropriate than INSUFFICIENT_EVIDENCE."
+    }
+  },
+  {
+    "claim": "Starrcade was an annual professional wrestling event that began in 1988.",
+    "gold": "FALSE",
+    "pred": "PARTIALLY_TRUE",
+    "correct": false,
+    "expert_verdicts": [
+      "PARTIALLY_TRUE",
+      "PARTIALLY_TRUE",
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "PARTIALLY_TRUE",
+      "pro_expert": "science",
+      "pro_rationale": "The provided evidence indicates that Starrcade was an annual professional wrestling event, supporting that part of the claim. However, the evidence does not mention the year it began, so there is insufficient support for the claim that it began in 1988.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The provided evidence confirms that Starrcade was an annual professional wrestling event, but it does not specify the year it began. Without a source indicating the start year of 1988, the claim cannot be fully verified.",
+      "judge_verdict": "PARTIALLY_TRUE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "The evidence confirms that Starrcade was an annual professional wrestling event, supporting that portion of the claim. However, it provides no information about the year it began, leaving the claim that it started in 1988 unsupported. Therefore the claim is only partially verified."
+    }
+  },
+  {
+    "claim": "Ron Weasley is a President.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": true,
+    "expert_verdicts": [
+      "FALSE",
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": null
+  },
+  {
+    "claim": "Sheryl Lee has yet to appear in a film as of 2016.",
+    "gold": "FALSE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "TRUE",
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "TRUE",
+      "pro_expert": "technology",
+      "pro_rationale": "The provided FEVER cache evidence explicitly states that Sheryl Lee has yet to appear in a film as of 2016, directly supporting the claim.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a single cached statement with moderate trust (0.5) asserting that Sheryl Lee had not appeared in a film as of 2016. This single, moderately trusted source is insufficient to conclusively verify the claim without additional corroborating evidence.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 65.0,
+      "judge_rationale": "The only supporting material is a single FEVER cache entry with moderate trust (0.5). While it directly states the claim, the lack of additional corroborating sources and the moderate reliability of the single source make the evidence insufficient to conclusively verify the claim. Therefore, the cautious assessment of insufficient evidence is better supported than a definitive TRUE verdict."
+    }
+  },
+  {
+    "claim": "The Road to El Dorado stars Tim Allen.",
+    "gold": "INSUFFICIENT_EVIDENCE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": true,
+    "expert_verdicts": [
+      "TRUE",
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "TRUE",
+      "pro_expert": "science",
+      "pro_rationale": "The provided evidence from the FEVER dataset explicitly states that Tim Allen stars in 'The Road to El Dorado.' This directly supports the claim, though the source trust level is moderate (0.5), leading to a confidence of 70.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only provided evidence is a single cached source (FEVER) stating that 'The Road to El Dorado stars Tim Allen' with a trust level of 0.5. This single, moderately trusted source is not strong enough to conclusively verify the claim, and no additional corroborating evidence is given. Therefore, the evidence is insufficient to determine the truth of the claim.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 65.0,
+      "judge_rationale": "The only evidence presented is a single FEVER cache entry stating that Tim Allen stars in 'The Road to El Dorado' with a moderate trust level (0.5). While this source directly supports the claim, its moderate reliability and lack of corroboration from additional, higher\u2011trust sources make it insufficient to conclusively verify the claim. Given the possibility of errors in the FEVER dataset and the absence of further supporting evidence, the more cautious assessment of insufficient evidence is better justified."
+    }
+  },
+  {
+    "claim": "Alice Cooper has been working in his field for over 50 years.",
+    "gold": "TRUE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE",
+      "TRUE"
+    ],
+    "debate": {
+      "pro_verdict": "TRUE",
+      "pro_expert": "general",
+      "pro_rationale": "The provided FEVER evidence snippet states that Alice Cooper has been working in his field for over (presumably 50) years, directly supporting the claim. Although the snippet is truncated and the source trust level is moderate (0.5), it aligns with the claim, leading to a reasonable confidence level.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "history",
+      "con_rationale": "The provided evidence is truncated and only partially shows the statement 'Alice Cooper has been working in his field for ove...'. It does not clearly confirm the specific duration of 'over 50 years', and the trust level of the source is moderate (0.5). Therefore, there is not enough reliable information to verify the claim.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "The only available evidence is a truncated FEVER snippet that reads 'Alice Cooper has been working in his field for ove...'. It does not specify the duration, nor does it confirm the claim of 'over 50 years'. Without the missing portion, we cannot verify the exact length of his career. Therefore, the evidence is insufficient to substantiate the claim, making the INSUFFICIENT_EVIDENCE verdict more justified than the TRUE verdict."
+    }
+  },
+  {
+    "claim": "Speech recognition incorporates knowledge and research into multiple fields.",
+    "gold": "TRUE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE",
+      "TRUE"
+    ],
+    "debate": {
+      "pro_verdict": "TRUE",
+      "pro_expert": "general",
+      "pro_rationale": "The provided FEVER evidence snippet indicates that speech recognition incorporates knowledge and research, implying it draws from multiple fields. This aligns with the claim that speech recognition integrates interdisciplinary knowledge. Although the evidence is brief and has moderate trust (0.5), it supports the statement.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "science",
+      "con_rationale": "The provided evidence is incomplete and truncated, offering no clear support or refutation of the claim that speech recognition incorporates knowledge and research from multiple fields. Without sufficient context or details, the claim cannot be reliably evaluated.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 75.0,
+      "judge_rationale": "The provided FEVER snippet is truncated ('Speech recognition incorporates knowledge and rese:') and does not clearly demonstrate that speech recognition draws from multiple distinct fields. While it hints at incorporation of knowledge and research, the lack of context prevents a definitive assessment of interdisciplinary scope. Consequently, the evidence does not sufficiently support the claim, making the SCIENCE expert's assessment more appropriate."
+    }
+  },
+  {
+    "claim": "Humphrey Bogart was ranked greatest male star of Classic American cinema.",
+    "gold": "TRUE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "expert_verdicts": [
+      "TRUE",
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "TRUE",
+      "pro_expert": "science",
+      "pro_rationale": "The provided FEVER cache snippet explicitly states that Humphrey Bogart was ranked the greatest male star of Classic American cinema, directly supporting the claim. Although the source trust level is moderate (0.5) and the excerpt is brief, it sufficiently confirms the ranking assertion.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The provided evidence is a brief, low-trust cached reference that merely mentions Humphrey Bogart being ranked as the greatest male star of Classic American cinema, without details on the source, methodology, or context of the ranking. No additional reliable sources are presented to verify the claim, making the evidence insufficient to confirm its accuracy.",
+      "judge_verdict": "INSUFFICIENT_EVIDENCE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "The only evidence is a brief FEVER cache snippet that states the claim but provides no information about the original source, its credibility, or the methodology behind the ranking. While the snippet directly mentions the ranking, the moderate trust level (0.5) and lack of corroborating reliable references make it insufficient to confirm the claim definitively. Therefore, the more cautious assessment (INSUFFICIENT_EVIDENCE) is better supported."
+    }
+  },
+  {
+    "claim": "The Lincoln-Douglas debates happened in Freeport, Illinois.",
+    "gold": "TRUE",
+    "pred": "TRUE",
+    "correct": true,
+    "expert_verdicts": [
+      "PARTIALLY_TRUE",
+      "TRUE"
+    ],
+    "debate": null
+  },
+  {
+    "claim": "David Spade starred in Joe Dirt 2: Beautiful Loser.",
+    "gold": "TRUE",
+    "pred": "TRUE",
+    "correct": true,
+    "expert_verdicts": [
+      "TRUE",
+      "INSUFFICIENT_EVIDENCE"
+    ],
+    "debate": {
+      "pro_verdict": "TRUE",
+      "pro_expert": "science",
+      "pro_rationale": "The provided FEVER evidence directly states that David Spade starred in Joe Dirt 2: Beautiful Loser, with a trust score of 0.5, indicating moderate support for the claim.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "general",
+      "con_rationale": "The only evidence provided is a single FEVER cache entry stating that David Spade starred in Joe Dirt 2: Beautiful Loser, with a moderate trust rating of 0.5. This single, moderately trusted source is not strong enough to conclusively verify the claim, so the evidence is considered insufficient.",
+      "judge_verdict": "TRUE",
+      "judge_confidence": 70.0,
+      "judge_rationale": "The FEVER evidence explicitly states that David Spade starred in *Joe Dirt 2: Beautiful Loser*. Although the trust score is moderate (0.5) and the evidence comes from a single source, FEVER is a recognized fact\u2011verification dataset that provides structured, claim\u2011specific evidence. In the context of film cast information, this level of evidence is sufficient to support the claim, making the SCIENCE expert's TRUE verdict better justified than the GENERAL expert's claim of insufficient evidence."
+    }
+  },
+  {
+    "claim": "Daag is a painting.",
+    "gold": "FALSE",
+    "pred": "TRUE",
+    "correct": false,
+    "expert_verdicts": [
+      "INSUFFICIENT_EVIDENCE",
+      "INSUFFICIENT_EVIDENCE",
+      "TRUE"
+    ],
+    "debate": {
+      "pro_verdict": "TRUE",
+      "pro_expert": "general",
+      "pro_rationale": "The provided FEVER evidence explicitly states that 'Daag is a painting.' Although the trust rating of the evidence set is moderate (0.5), it directly supports the claim, leading to a judgment of true with moderate confidence.",
+      "con_verdict": "INSUFFICIENT_EVIDENCE",
+      "con_expert": "medical",
+      "con_rationale": "The only provided evidence is a cached FEVER entry stating 'Related: Daag is a painting' with a trust score of 0.5, which is low confidence. This single, low\u2011trust source does not sufficiently substantiate the claim, so the evidence is considered insufficient to determine truth.",
+      "judge_verdict": "TRUE",
+      "judge_confidence": 65.0,
+      "judge_rationale": "The only available evidence is a FEVER cache entry that explicitly states \"Daag is a painting.\" Although the trust score of this source is moderate (0.5), it directly supports the claim without contradiction. A single, directly relevant source of moderate reliability is generally sufficient to accept the claim as true, albeit with only moderate confidence. The MEDICAL expert's demand for higher\u2011trust evidence is overly stringent for this straightforward assertion."
+    }
+  }
+]

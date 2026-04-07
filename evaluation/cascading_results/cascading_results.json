@@ -1,0 +1,926 @@
+{
+  "stats": {
+    "total": 100,
+    "correct": 99,
+    "accuracy": 0.99,
+    "tier_distribution": {
+      "tier_1_fever": 100
+    },
+    "tier_percentages": {
+      "tier_1_fever": "100.0%"
+    },
+    "response_time_stats": {
+      "tier_1_fever_avg": 0.0,
+      "tier_2_llm_avg": 0,
+      "tier_3_full_avg": 0,
+      "overall_avg": 0.0
+    },
+    "estimated_cost": {
+      "total_units": 0.1,
+      "per_claim_avg": 0.001,
+      "vs_always_full": "0.05x baseline"
+    }
+  },
+  "predictions": [
+    {
+      "claim": "Tilda Swinton is a vegan.",
+      "gold": "INSUFFICIENT_EVIDENCE",
+      "pred": "INSUFFICIENT_EVIDENCE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "There is a capital called Mogadishu.",
+      "gold": "TRUE",
+      "pred": "TRUE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Andrew Kevin Walker is only Chinese.",
+      "gold": "FALSE",
+      "pred": "FALSE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "The Cretaceous ended.",
+      "gold": "TRUE",
+      "pred": "TRUE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "CBS is the network that aired The Millers.",
+      "gold": "TRUE",
+      "pred": "TRUE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Sim\u00f3n Bol\u00edvar is only known as Sim\u00f3n Bol\u00edvar.",
+      "gold": "FALSE",
+      "pred": "FALSE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Colin Kaepernick became a starter during the 49ers 63rd season in the Republican Party.",
+      "gold": "INSUFFICIENT_EVIDENCE",
+      "pred": "INSUFFICIENT_EVIDENCE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Hot Right Now is mistakenly attributed to DJ Fresh.",
+      "gold": "FALSE",
+      "pred": "FALSE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Marcus Bentley is a broadcaster.",
+      "gold": "TRUE",
+      "pred": "TRUE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Jennifer Lopez made a single.",
+      "gold": "TRUE",
+      "pred": "TRUE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Vedam was written and directed by Christopher Nolan.",
+      "gold": "FALSE",
+      "pred": "FALSE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Starrcade was an annual professional wrestling event that began in 1988.",
+      "gold": "FALSE",
+      "pred": "FALSE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Steve Wozniak was born after the Apple II came out.",
+      "gold": "FALSE",
+      "pred": "FALSE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "John Dolmayan was born on July 15, 1873.",
+      "gold": "FALSE",
+      "pred": "FALSE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Despicable Me 2 was directed by a lake.",
+      "gold": "FALSE",
+      "pred": "INSUFFICIENT_EVIDENCE",
+      "correct": false,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Sikkim is a part of the World Bank.",
+      "gold": "INSUFFICIENT_EVIDENCE",
+      "pred": "INSUFFICIENT_EVIDENCE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Christa McAuliffe taught social studies at Concord High School.",
+      "gold": "TRUE",
+      "pred": "TRUE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Ron Weasley is a President.",
+      "gold": "INSUFFICIENT_EVIDENCE",
+      "pred": "INSUFFICIENT_EVIDENCE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Sheryl Lee has yet to appear in a film as of 2016.",
+      "gold": "FALSE",
+      "pred": "FALSE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "The Road to El Dorado stars Tim Allen.",
+      "gold": "INSUFFICIENT_EVIDENCE",
+      "pred": "INSUFFICIENT_EVIDENCE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "The heart beats at a resting rate close to 22 beats per minute.",
+      "gold": "FALSE",
+      "pred": "FALSE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Tool has won three Oscars.",
+      "gold": "FALSE",
+      "pred": "FALSE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Youtube is not a website.",
+      "gold": "FALSE",
+      "pred": "FALSE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Psych is a required course in California.",
+      "gold": "INSUFFICIENT_EVIDENCE",
+      "pred": "INSUFFICIENT_EVIDENCE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Raees (film) stars a Buddhist.",
+      "gold": "INSUFFICIENT_EVIDENCE",
+      "pred": "INSUFFICIENT_EVIDENCE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "2015 was the year when the principal photography of The Disaster Aritst (film) started.",
+      "gold": "TRUE",
+      "pred": "TRUE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "There is a British actor name Marcus Bentley.",
+      "gold": "TRUE",
+      "pred": "TRUE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Bruce Shand was born on September 22nd, 1917.",
+      "gold": "FALSE",
+      "pred": "FALSE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Drake Bell put out an extended play in 2011.",
+      "gold": "TRUE",
+      "pred": "TRUE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Miracle at St. Anna only tells the story of four cats.",
+      "gold": "FALSE",
+      "pred": "FALSE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Caroline Kennedy is American.",
+      "gold": "TRUE",
+      "pred": "TRUE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "A monk only avoids practicing religious asceticism.",
+      "gold": "FALSE",
+      "pred": "FALSE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "The Mod Squad is a series that fits into the genre of crime drama.",
+      "gold": "TRUE",
+      "pred": "TRUE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Congressional Space Medal of Honor is the highest award given only to astronauts by NASA.",
+      "gold": "TRUE",
+      "pred": "TRUE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Diwali originated in India.",
+      "gold": "INSUFFICIENT_EVIDENCE",
+      "pred": "INSUFFICIENT_EVIDENCE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Alice Cooper has been working in his field for over 50 years.",
+      "gold": "TRUE",
+      "pred": "TRUE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Palo Alto, California is 50 miles from the San Francisco Bay Area.",
+      "gold": "INSUFFICIENT_EVIDENCE",
+      "pred": "INSUFFICIENT_EVIDENCE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Roland Emmerich campaigns for the straight community.",
+      "gold": "INSUFFICIENT_EVIDENCE",
+      "pred": "INSUFFICIENT_EVIDENCE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Speech recognition incorporates knowledge and research into multiple fields.",
+      "gold": "TRUE",
+      "pred": "TRUE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Poldark airs on HBO.",
+      "gold": "FALSE",
+      "pred": "FALSE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Down with Love is only a book.",
+      "gold": "FALSE",
+      "pred": "FALSE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "T2 Trainspotting is a 2017 British comedy drama book.",
+      "gold": "FALSE",
+      "pred": "FALSE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Penguin Books sold movies through Woolworths and other high street stores.",
+      "gold": "FALSE",
+      "pred": "FALSE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Excuse My French is the debut album of an artist.",
+      "gold": "TRUE",
+      "pred": "TRUE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Wales has a small region rich in coal deposits.",
+      "gold": "INSUFFICIENT_EVIDENCE",
+      "pred": "INSUFFICIENT_EVIDENCE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Poseidon grossed less than $1 million at the worldwide box office.",
+      "gold": "FALSE",
+      "pred": "FALSE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Baz Luhrmann's film Australia stars Nicole Kidman.",
+      "gold": "TRUE",
+      "pred": "TRUE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Michael Vick is only Armenian.",
+      "gold": "FALSE",
+      "pred": "FALSE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Folklore includes proverbs.",
+      "gold": "TRUE",
+      "pred": "TRUE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "First Motion Picture Unit produced zero training films.",
+      "gold": "FALSE",
+      "pred": "FALSE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Humphrey Bogart was ranked greatest male star of Classic American cinema.",
+      "gold": "TRUE",
+      "pred": "TRUE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Angelsberg is in Canada.",
+      "gold": "FALSE",
+      "pred": "FALSE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "The White House Press Secretary is a celebrity.",
+      "gold": "INSUFFICIENT_EVIDENCE",
+      "pred": "INSUFFICIENT_EVIDENCE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Lost was on FOX.",
+      "gold": "INSUFFICIENT_EVIDENCE",
+      "pred": "INSUFFICIENT_EVIDENCE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Robert Palmer (writer) has written for the New York Times.",
+      "gold": "TRUE",
+      "pred": "TRUE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "The Concert for Bangladesh is recognized as a highly successful and influential project.",
+      "gold": "TRUE",
+      "pred": "TRUE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Men in Black II stars Tommy Lee Jones in the lead role.",
+      "gold": "INSUFFICIENT_EVIDENCE",
+      "pred": "INSUFFICIENT_EVIDENCE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Mani Ratnam is widely credited with altering the profile of Indian cuisine.",
+      "gold": "FALSE",
+      "pred": "FALSE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "The Lincoln-Douglas debates happened in Freeport, Illinois.",
+      "gold": "TRUE",
+      "pred": "TRUE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Anne Rice was born in 1997.",
+      "gold": "FALSE",
+      "pred": "FALSE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Idris Elba plays a role on House.",
+      "gold": "INSUFFICIENT_EVIDENCE",
+      "pred": "INSUFFICIENT_EVIDENCE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Cheese in the Trap (TV series) only stars animals.",
+      "gold": "FALSE",
+      "pred": "FALSE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Winter's Tale is by an American.",
+      "gold": "TRUE",
+      "pred": "TRUE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Danielle Cormack is an actress.",
+      "gold": "TRUE",
+      "pred": "TRUE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "David Spade starred in Joe Dirt 2: Beautiful Loser.",
+      "gold": "TRUE",
+      "pred": "TRUE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Policies implemented by Margaret Thatcher came to be known as Thatcherism.",
+      "gold": "TRUE",
+      "pred": "TRUE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Duff McKagan writes sometimes.",
+      "gold": "TRUE",
+      "pred": "TRUE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "The Pelican Brief is based solely on a television series.",
+      "gold": "FALSE",
+      "pred": "FALSE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Fabian Nicieza created settings for comic books.",
+      "gold": "INSUFFICIENT_EVIDENCE",
+      "pred": "INSUFFICIENT_EVIDENCE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Daag is a painting.",
+      "gold": "FALSE",
+      "pred": "FALSE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Phillip Glass has listened to eleven concertos.",
+      "gold": "INSUFFICIENT_EVIDENCE",
+      "pred": "INSUFFICIENT_EVIDENCE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Bessie Smith was born breach on April 15, 1894.",
+      "gold": "INSUFFICIENT_EVIDENCE",
+      "pred": "INSUFFICIENT_EVIDENCE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "In 1930, Albert S. Ruddy is born.",
+      "gold": "TRUE",
+      "pred": "TRUE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Sidse Babett Knudsen was born on November 22nd, 1968.",
+      "gold": "TRUE",
+      "pred": "TRUE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "The horse was domesticated on a broad scale by 3103 BC.",
+      "gold": "FALSE",
+      "pred": "FALSE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "The New Orleans Pelicans play in the Eastern Conference of the NBA.",
+      "gold": "FALSE",
+      "pred": "FALSE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Blue Jasmine has Sally Hawkins acting in it.",
+      "gold": "TRUE",
+      "pred": "TRUE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Annette Badland murdered Doomsday Dora in The Sparticle Mystery.",
+      "gold": "INSUFFICIENT_EVIDENCE",
+      "pred": "INSUFFICIENT_EVIDENCE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Residents of Basildon work in Central London.",
+      "gold": "INSUFFICIENT_EVIDENCE",
+      "pred": "INSUFFICIENT_EVIDENCE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Sora (Kingdom Hearts) and Donald Duck went on an adventure.",
+      "gold": "INSUFFICIENT_EVIDENCE",
+      "pred": "INSUFFICIENT_EVIDENCE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Ashton Kutcher was co-stars with Cameron Diaz.",
+      "gold": "TRUE",
+      "pred": "TRUE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Basildon is well connected to Americans.",
+      "gold": "INSUFFICIENT_EVIDENCE",
+      "pred": "INSUFFICIENT_EVIDENCE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Middle-earth was created by British writer J. R. R. Tolkien.",
+      "gold": "TRUE",
+      "pred": "TRUE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "The maximum elevation in the Hindu Kush is at Tirichmir.",
+      "gold": "INSUFFICIENT_EVIDENCE",
+      "pred": "INSUFFICIENT_EVIDENCE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Middle-earth is a real place.",
+      "gold": "FALSE",
+      "pred": "FALSE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Crystal Kay was incapable of covering the song Rhythm Nation.",
+      "gold": "FALSE",
+      "pred": "FALSE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Juventus F.C. has worn a red-and-tan away uniform since 1903.",
+      "gold": "INSUFFICIENT_EVIDENCE",
+      "pred": "INSUFFICIENT_EVIDENCE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Miranda Otto began her film acting career at age 18.",
+      "gold": "TRUE",
+      "pred": "TRUE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Carlos Santana is both American and Mexican.",
+      "gold": "TRUE",
+      "pred": "TRUE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "A monk practices atheistic asceticism.",
+      "gold": "INSUFFICIENT_EVIDENCE",
+      "pred": "INSUFFICIENT_EVIDENCE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Jackpot had 1150 screens release in India on December 13, 2013.",
+      "gold": "TRUE",
+      "pred": "TRUE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "WGBH-TV is a non-commercial educational PBS member television station.",
+      "gold": "INSUFFICIENT_EVIDENCE",
+      "pred": "INSUFFICIENT_EVIDENCE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "The Washington Wizards won a division title in 2017 against the Miami Heat.",
+      "gold": "INSUFFICIENT_EVIDENCE",
+      "pred": "INSUFFICIENT_EVIDENCE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Soyuz is still in service as a set of satellites.",
+      "gold": "INSUFFICIENT_EVIDENCE",
+      "pred": "INSUFFICIENT_EVIDENCE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Stanley Williams stayed in Cuba his whole life.",
+      "gold": "FALSE",
+      "pred": "FALSE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Winter's Tale is a collaborative work by 300 authors.",
+      "gold": "INSUFFICIENT_EVIDENCE",
+      "pred": "INSUFFICIENT_EVIDENCE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Edgar Wright is a person who acts.",
+      "gold": "TRUE",
+      "pred": "TRUE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "The rate of endometrial cancer has declined everywhere.",
+      "gold": "INSUFFICIENT_EVIDENCE",
+      "pred": "INSUFFICIENT_EVIDENCE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Sim\u00f3n Bol\u00edvar is known as El Libre.",
+      "gold": "INSUFFICIENT_EVIDENCE",
+      "pred": "INSUFFICIENT_EVIDENCE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    },
+    {
+      "claim": "Kelly Preston was involved with accounting.",
+      "gold": "INSUFFICIENT_EVIDENCE",
+      "pred": "INSUFFICIENT_EVIDENCE",
+      "correct": true,
+      "response_time_sec": 0.0,
+      "tier_used": "tier_1_fever",
+      "confidence": 85.0
+    }
+  ]
+}

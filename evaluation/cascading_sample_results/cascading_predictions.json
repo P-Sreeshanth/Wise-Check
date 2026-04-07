@@ -1,0 +1,11 @@
+[
+  {
+    "claim": "Vitamin C may reduce cold duration in some cases",
+    "gold": "PARTIALLY_TRUE",
+    "pred": "INSUFFICIENT_EVIDENCE",
+    "correct": false,
+    "response_time_sec": 1.71,
+    "tier_used": "tier_2_llm",
+    "confidence": 10.0
+  }
+]

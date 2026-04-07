@@ -1,0 +1,19 @@
+======================================================================
+CONFIDENCE-CASCADING PIPELINE - EVALUATION SUMMARY
+======================================================================
+
+TEST SET SIZE: 1
+OVERALL ACCURACY: 0.0%
+AVERAGE RESPONSE TIME: 1.706 seconds
+
+TIER DISTRIBUTION:
+  Tier 1 (FEVER Fast-Path):   0 (  0.0%)
+
+EFFICIENCY GAINS:
+  Cost Reduction: 0.50x baseline
+  Estimated Savings: 50.0% cost reduction
+
+RESPONSE TIME BREAKDOWN:
+  Tier 1 (FEVER): 0.000s
+  Tier 2 (LLM): 1.706s
+  Tier 3 (Full): 0.000s

@@ -1,0 +1,35 @@
+{
+  "stats": {
+    "total": 1,
+    "correct": 0,
+    "accuracy": 0.0,
+    "tier_distribution": {
+      "tier_2_llm": 1
+    },
+    "tier_percentages": {
+      "tier_2_llm": "100.0%"
+    },
+    "response_time_stats": {
+      "tier_1_fever_avg": 0,
+      "tier_2_llm_avg": 1.706,
+      "tier_3_full_avg": 0,
+      "overall_avg": 1.706
+    },
+    "estimated_cost": {
+      "total_units": 0.01,
+      "per_claim_avg": 0.01,
+      "vs_always_full": "0.50x baseline"
+    }
+  },
+  "predictions": [
+    {
+      "claim": "Vitamin C may reduce cold duration in some cases",
+      "gold": "PARTIALLY_TRUE",
+      "pred": "INSUFFICIENT_EVIDENCE",
+      "correct": false,
+      "response_time_sec": 1.71,
+      "tier_used": "tier_2_llm",
+      "confidence": 10.0
+    }
+  ]
+}
